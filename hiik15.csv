@@ -1,0 +1,418 @@
+﻿region,id,conflict,type,start,intensity2014,intensity2015,issues,territory,secession,autonomy,systemideology,nationalpower,subnationalpredominance,internationalpower,resources,other
+Europe,10048,Armenia (opposition),intrastate,2003,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,10192,Armenia – Azerbaijan,interstate,1987,3,3,territory,1,0,0,0,0,0,0,0,0
+Europe,10046,Azerbaijan (Nagorno-Karabakh),intrastate,1988,3,3,secession,0,1,0,0,0,0,0,0,0
+Europe,10012,Azerbaijan (opposition),intrastate,2003,1,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,10000,Azerbaijan – Iran,interstate,2011,1,1,international power,0,0,0,0,0,0,1,0,0
+Europe,10024,Belarus (opposition),intrastate,1994,1,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,10021,Belarus – Poland,interstate,1994,1,1,international power,0,0,0,0,0,0,1,0,0
+Europe,10033,Belgium (Flemish nationalists / Flanders),intrastate,2007,1,0,autonomy,0,0,1,0,0,0,0,0,0
+Europe,11058,Bosnia and Herzegovina (Bosnian Croats / Herzegovina),intrastate,1991,1,1,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10102,Bosnia and Herzegovina (Bosnian Serbs / Republic of Srpska),intrastate,1995,1,1,secession,0,1,0,0,0,0,0,0,0
+Europe,12001,Bosnia and Herzegovina (Islamist militant groups),intrastate,2007,2,3,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+Europe,10908,Bulgaria (opposition),intrastate,2013,1,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,11052,"Croatia (Croatian Serbs / Krajina, West and East Slavonia)",intrastate,1991,1,1,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10201,Cyprus (TRNC / Northern Cyprus),intrastate,1963,2,2,"secession, resources",0,1,0,0,0,0,0,1,0
+Europe,10026,Cyprus – Turkey,interstate,2005,2,2,"territory, international power, resources",1,0,0,0,0,0,1,1,0
+Europe,10037,Estonia (Russian-speaking minority),intrastate,1991,1,1,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10190,France (FLNC / Corsica),intrastate,1975,2,1,secession,0,1,0,0,0,0,0,0,0
+Europe,10133,FYROM (Albanian minority),intrastate,1991,3,3,autonomy,0,0,1,0,0,0,0,0,0
+Europe,12003,FYROM (opposition),intrastate,2014,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,10002,Georgia (Abkhazia),intrastate,1989,2,2,secession,0,1,0,0,0,0,0,0,0
+Europe,10029,Georgia (Armenian minority),intrastate,2004,1,1,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10028,Georgia (Azeri minority),intrastate,2004,2,2,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10045,Georgia (opposition),intrastate,2007,2,3,national power,0,0,0,0,1,0,0,0,0
+Europe,10003,Georgia (South Ossetia),intrastate,1989,2,2,secession,0,1,0,0,0,0,0,0,0
+Europe,11089,Greece (left-wing militants – right-wing militants),substate,1976,3,2,system/ideology,0,0,0,1,0,0,0,0,0
+Europe,11088,Greece (right-wing militants),intrastate,1985,3,2,system/ideology,0,0,0,1,0,0,0,0,0
+Europe,10074,"Greece (social protests, left-wing militants)",intrastate,2010,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+Europe,10013,Greece – FYROM (official name of FYROM),interstate,1991,1,1,other,0,0,0,0,0,0,0,0,1
+Europe,10211,Hungary (right-wings – minorities),substate,2008,2,3,system/ideology,0,0,0,1,0,0,0,0,0
+Europe,10203,"Hungary – Romania, Slovakia, Ukraine (Hungarian minorities)",interstate,1989,1,1,"autonomy, international power",0,0,1,0,0,0,1,0,0
+Europe,10182,Latvia (Russian-speaking minority),intrastate,1991,1,1,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10085,Moldova (opposition),intrastate,2009,2,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,10181,Moldova (Transnistria),intrastate,1989,2,2,secession,0,1,0,0,0,0,0,0,0
+Europe,12000,Romania (opposition),intrastate,2012,2,1,national power,0,0,0,0,1,0,0,0,0
+Europe,12002,Russia (Islamist militants / Northern Caucasus),intrastate,1989,4,3,"secession, system/ideology",0,1,0,1,0,0,0,0,0
+Europe,10027,Russia (opposition),intrastate,2001,2,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,10038,Russia – Estonia,interstate,1994,2,2,"territory, international power",1,0,0,0,0,0,1,0,0
+Europe,10001,Russia – Georgia,interstate,1992,2,2,international power,0,0,0,0,0,0,1,0,0
+Europe,10191,Russia – Kazakhstan et al. (Caspian Sea),interstate,1991,1,1,"territory, international power, resources",1,0,0,0,0,0,1,1,0
+Europe,10183,Russia – Latvia,interstate,1994,2,2,international power,0,0,0,0,0,0,1,0,0
+Europe,10034,Russia – Norway et al. (Arctic),interstate,2001,1,1,"territory, resources",1,0,0,0,0,0,0,1,0
+Europe,10231,Russia – Ukraine,interstate,2003,3,2,"territory, international power, resources, other",1,0,0,0,0,0,1,1,1
+Europe,10132,Serbia (Albanian minority / Presevo Valley),intrastate,2000,1,1,autonomy,0,0,1,0,0,0,0,0,0
+Europe,11054,Serbia (Bosniak minority / Sandzak),intrastate,1991,1,1,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10031,Serbia (Islamist militant groups / Sandzak),intrastate,2007,1,1,system/ideology,0,0,0,1,0,0,0,0,0
+Europe,12005,Serbia (Kosovo – opposition),intrastate,2015,0,3,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+Europe,10131,Serbia (Kosovo),intrastate,1989,1,1,secession,0,1,0,0,0,0,0,0,0
+Europe,10786,Serbia (Serbian minority – Kosovar government),intrastate,2012,3,1,"autonomy, system/ideology",0,0,1,1,0,0,0,0,0
+Europe,10043,Serbia (Vojvodina),intrastate,1989,1,1,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10103,Slovenia – Croatia (border),interstate,1991,1,1,territory,1,0,0,0,0,0,0,0,0
+Europe,10035,Spain (Catalan nationalists / Catalonia),intrastate,1979,1,1,secession,0,1,0,0,0,0,0,0,0
+Europe,10081,"Spain (ETA, PNV / Basque Provinces)",intrastate,1959,1,1,secession,0,1,0,0,0,0,0,0,0
+Europe,10083,Spain – United Kingdom (Gibraltar),interstate,1954,2,2,territory,1,0,0,0,0,0,0,0,0
+Europe,10022,Turkey – Armenia,interstate,1991,1,1,"international power, other",0,0,0,0,0,0,1,0,1
+Europe,10202,Turkey – Greece (border),interstate,1973,2,2,"territory, resources",1,0,0,0,0,0,0,1,0
+Europe,11067,Ukraine (Crimea),intrastate,1992,3,2,"secession, resources",0,1,0,0,0,0,0,1,0
+Europe,10112,Ukraine (Crimean Tatars),intrastate,1988,2,2,autonomy,0,0,1,0,0,0,0,0,0
+Europe,10110,Ukraine (Donbas),intrastate,2014,5,5,"secession, system/ideology, resources",0,1,0,1,0,0,0,1,0
+Europe,10109,Ukraine (opposition),intrastate,2013,4,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,10111,Ukraine (right-wing militants),intrastate,2014,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Europe,10161,United Kingdom (Nationalists / Northern Ireland),intrastate,1968,3,3,secession,0,1,0,0,0,0,0,0,0
+Europe,10051,United Kingdom (Scottish nationalists / Scotland),intrastate,2007,2,2,secession,0,1,0,0,0,0,0,0,0
+Europe,10073,"USA, EU et al. – Russia",interstate,2007,2,2,"system/ideology, international power",0,0,0,1,0,0,1,0,0
+sub-Saharan Africa,20077,Angola (FLEC / Cabinda),intrastate,1975,3,2,"secession, resources",0,1,0,0,0,0,0,1,0
+sub-Saharan Africa,20078,Angola (UNITA),intrastate,1975,1,1,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,21031,Burkina Faso (opposition),intrastate,2014,3,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20614,Burundi (opposition),intrastate,2006,3,4,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,0,2,international power,0,0,0,0,0,0,1,0,0
+sub-Saharan Africa,20613,"Burundi, DR Congo (FNL)",intrastate,2005,3,4,"national power, subnational predominance",0,0,0,0,1,1,0,0,0
+sub-Saharan Africa,20853,Cameroon (militants / Bakassi),intrastate,2006,1,1,secession,0,1,0,0,0,0,0,0,0
+sub-Saharan Africa,20885,Côte d’Ivoire (opposition),intrastate,1999,3,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20091,Côte d\\'Ivoire (militant groups),intrastate,2012,3,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,21080,Central African Republic (Anti-Balaka – ex-Séléka),intrastate,2012,5,5,"national power, resources",0,0,0,0,1,0,0,1,0
+sub-Saharan Africa,20086,"Central African Republic, DR Congo, South Sudan, Uganda (LRA)",intrastate,1987,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20607,Chad (opposition),intrastate,1990,3,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20606,Chad (rebel groups),intrastate,2005,3,2,"national power, resources",0,0,0,0,1,0,0,1,0
+sub-Saharan Africa,21300,Djibouti (FRUD),intrastate,1991,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,21312,Djibouti (opposition),intrastate,2011,2,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20011,DR Congo (Bantu – Batwa / Katanga),intrastate,2013,4,4,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20880,DR Congo (ex-M23),intrastate,2004,2,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20210,DR Congo (Ituri militias),intrastate,1999,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20887,DR Congo (Kata Katanga / Katanga),intrastate,2011,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20617,DR Congo (Mayi-Mayi et al.),intrastate,2003,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20013,DR Congo (opposition),intrastate,1997,3,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20180,DR Congo – Rwanda,interstate,1998,3,2,"territory, international power",1,0,0,0,0,0,1,0,0
+sub-Saharan Africa,20618,"DR Congo, Rwanda (FDLR)",intrastate,1994,3,4,"national power, subnational predominance, resources",0,0,0,0,1,1,0,1,0
+sub-Saharan Africa,20089,"DR Congo, Uganda (ADF)",intrastate,1995,5,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20100,"Equatorial Guinea – Gabon (Mbanié, Cocotier, Conga islands)",interstate,1970,1,1,"territory, resources",1,0,0,0,0,0,0,1,0
+sub-Saharan Africa,21310,Eritrea (RSADO),intrastate,1999,3,2,autonomy,0,0,1,0,0,0,0,0,0
+sub-Saharan Africa,21060,Ethiopia (ARDUF),intrastate,1995,2,2,autonomy,0,0,1,0,0,0,0,0,0
+sub-Saharan Africa,20087,Ethiopia (OLF / Oromiya),intrastate,1992,3,3,secession,0,1,0,0,0,0,0,0,0
+sub-Saharan Africa,20088,Ethiopia (ONLF / Ogaden),intrastate,1984,3,3,"autonomy, resources",0,0,1,0,0,0,0,1,0
+sub-Saharan Africa,20206,Ethiopia (opposition),intrastate,2005,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20851,Ethiopia (TPDM),intrastate,2002,2,2,system/ideology,0,0,0,1,0,0,0,0,0
+sub-Saharan Africa,21200,"Ethiopia – Egypt, Sudan (GERD)",interstate,2011,2,1,resources,0,0,0,0,0,0,0,1,0
+sub-Saharan Africa,20004,Ethiopia – Eritrea,interstate,1961,1,1,territory,1,0,0,0,0,0,0,0,0
+sub-Saharan Africa,20953,Gabon (opposition groups),intrastate,2009,3,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20202,Guinea (Guerze – Konianke),substate,2001,1,1,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20311,Guinea (opposition),intrastate,2006,2,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20901,Guinea-Bissau (coup plotters),intrastate,2009,1,0,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20081,Guinea-Bissau (opposition),intrastate,1998,1,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20082,Kenya (inter-ethnic violence),substate,1963,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20000,Kenya (MRC / Coast),intrastate,2008,3,2,secession,0,1,0,0,0,0,0,0,0
+sub-Saharan Africa,20314,Kenya (Mungiki),intrastate,1997,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20179,Kenya (opposition),intrastate,1999,3,2,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20030,Lesotho (military factions),intrastate,2014,3,0,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20881,Madagascar (opposition),intrastate,2009,2,1,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20056,"Mali (HCUA, MNLA et al. / Azawad)",intrastate,1989,3,3,autonomy,0,0,1,0,0,0,0,0,0
+sub-Saharan Africa,25001,Mali (inter-militant rivalry / northern Mali),substate,2012,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20956,Mali (Islamist groups),intrastate,2009,4,4,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+sub-Saharan Africa,20291,Mali (military factions),intrastate,2012,1,1,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,29987,Mali (opposition groups),intrastate,2012,1,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,21100,Mozambique (RENAMO),intrastate,2012,3,3,autonomy,0,0,1,0,0,0,0,0,0
+sub-Saharan Africa,20957,Niger (Islamist groups),intrastate,2008,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+sub-Saharan Africa,20883,Niger (opposition),intrastate,2009,3,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20048,Nigeria (Christian – Muslims),substate,1960,3,1,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20889,Nigeria (Eggon groups / Nasarawa State),intrastate,2012,1,2,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20886,Nigeria (farmers – pastoralists),substate,1960,5,5,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20047,Nigeria (Ijaw groups / Niger Delta),intrastate,1997,3,3,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20118,Nigeria (Islamic Movement),intrastate,1991,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+sub-Saharan Africa,20200,Nigeria (MASSOB / Biafra),intrastate,1967,2,3,secession,0,1,0,0,0,0,0,0,0
+sub-Saharan Africa,20049,"Nigeria (MOSOP, Ogoni / Niger Delta)",intrastate,1990,2,1,"autonomy, resources",0,0,1,0,0,0,0,1,0
+sub-Saharan Africa,20912,Nigeria (northerners – southerners),intrastate,1960,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20045,Nigeria – Cameroon (Bakassi),interstate,1961,1,1,"territory, resources",1,0,0,0,0,0,0,1,0
+sub-Saharan Africa,20952,"Nigeria, Cameroon, Chad, Niger (Boko Haram)",intrastate,2003,5,5,system/ideology,0,0,0,1,0,0,0,0,0
+sub-Saharan Africa,20117,Republic of Congo (opposition),intrastate,2015,0,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20950,Rwanda (opposition),intrastate,2003,2,2,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20621,Rwanda – France,interstate,2004,1,1,other,0,0,0,0,0,0,0,0,1
+sub-Saharan Africa,20103,Senegal (June 23 Movement),intrastate,2011,1,1,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20623,Senegal (MFDC / Casamance),intrastate,1982,2,3,secession,0,1,0,0,0,0,0,0,0
+sub-Saharan Africa,20909,Sierra Leone (APC – SLPP),intrastate,2007,1,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20655,Somalia (ASWJ),intrastate,2014,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,21089,Somalia (Habr Gedir – Biymal / Lower Shabelle),substate,2013,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,21091,Somalia (Hawadle – Surre / Hiiraan),substate,2012,3,3,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,21090,Somalia (inter-militia rivalry / Jubaland),substate,1991,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20904,Somalia (Khatumo State – Puntland – Somaliland),substate,1998,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20625,Somalia (Puntland),intrastate,1998,1,1,autonomy,0,0,1,0,0,0,0,0,0
+sub-Saharan Africa,20052,Somalia (Somaliland),intrastate,1991,1,1,secession,0,1,0,0,0,0,0,0,0
+sub-Saharan Africa,20624,"Somalia, Kenya (al-Shabaab)",intrastate,2006,5,5,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20854,South Africa (anti-immigrants – immigrants),substate,1994,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20005,South Africa (KwaZulu-Natal),intrastate,1990,3,1,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20951,South Sudan (inter-communal violence),substate,2011,4,5,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,25002,South Sudan (opposition),intrastate,2011,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20920,South Sudan (SPLM/A-in-Opposition),intrastate,2013,5,5,"system/ideology, national power, resources",0,0,0,1,1,0,0,1,0
+sub-Saharan Africa,20911,South Sudan (various militias),intrastate,2011,2,3,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+sub-Saharan Africa,25003,"South Sudan, Uganda (border communities)",intrastate,2011,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20111,Sudan (Darfur),intrastate,2003,5,5,"autonomy, resources",0,0,1,0,0,0,0,1,0
+sub-Saharan Africa,20204,Sudan (Eastern Front),intrastate,2005,1,1,"autonomy, resources",0,0,1,0,0,0,0,1,0
+sub-Saharan Africa,21084,Sudan (inter-communual violence),substate,2007,5,5,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,21210,Sudan (opposition),intrastate,2011,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20907,"Sudan (SPLM/A-North / South Kordofan, Blue Nile)",intrastate,2011,5,5,autonomy,0,0,1,0,0,0,0,0,0
+sub-Saharan Africa,20906,Sudan – South Sudan,interstate,2011,3,3,"territory, resources",1,0,0,0,0,0,0,1,0
+sub-Saharan Africa,20055,Swaziland (opposition),intrastate,1998,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20099,Tanzania (Christians – Muslims),substate,2012,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+sub-Saharan Africa,20002,"Tanzania (CUF, Chadema – CCM)",intrastate,1993,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+sub-Saharan Africa,20010,Tanzania (Uamsho / Zanzibar),intrastate,2003,3,2,"secession, system/ideology",0,1,0,1,0,0,0,0,0
+sub-Saharan Africa,20101,Togo (opposition),intrastate,1963,3,2,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20954,Uganda (Baganda / Buganda),intrastate,1995,1,1,"autonomy, other",0,0,1,0,0,0,0,0,1
+sub-Saharan Africa,20014,Uganda (Bakonzo / Rwenzururu),intrastate,2014,3,2,"autonomy, resources",0,0,1,0,0,0,0,1,0
+sub-Saharan Africa,20012,Uganda (inter-communal rivalry / Rwenzururu),substate,2012,3,2,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+sub-Saharan Africa,20903,Uganda (opposition),intrastate,2001,3,3,national power,0,0,0,0,1,0,0,0,0
+sub-Saharan Africa,20001,Zimbabwe (opposition),intrastate,2000,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Americas,30062,Argentina – United Kingdom (Falkland Islands/Islas Malvinas),interstate,1833,2,2,"territory, resources",1,0,0,0,0,0,0,1,0
+the Americas,30022,Bolivia (socioeconomic protests),intrastate,1983,3,3,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+the Americas,31055,Bolivia – Chile (access to sea),interstate,1883,1,1,"territory, resources",1,0,0,0,0,0,0,1,0
+the Americas,32014,Brazil (drug trafficking organizations),intrastate,2010,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+the Americas,32332,Brazil (indigenous groups),intrastate,1985,3,1,"autonomy, resources",0,0,1,0,0,0,0,1,0
+the Americas,30174,"Brazil (MST, MTST)",intrastate,1996,3,2,resources,0,0,0,0,0,0,0,1,0
+the Americas,32333,Brazil (social protests),intrastate,2013,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Americas,30267,Chile (anarchist groups),intrastate,2014,3,2,system/ideology,0,0,0,1,0,0,0,0,0
+the Americas,30257,Chile (Mapuche / Araucanía),intrastate,2008,3,3,"autonomy, resources",0,0,1,0,0,0,0,1,0
+the Americas,32010,Chile (Rapa Nui / Easter Island),intrastate,2010,1,1,secession,0,1,0,0,0,0,0,0,0
+the Americas,30266,Chile (social movements),intrastate,2006,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Americas,30225,Colombia (ASCAMCAT / Catatumbo),intrastate,2013,1,1,"autonomy, system/ideology, resources",0,0,1,1,0,0,0,1,0
+the Americas,30003,Colombia (ELN),intrastate,1964,3,3,"system/ideology, subnational predominance, resources",0,0,0,1,0,1,0,1,0
+the Americas,30002,Colombia (FARC),intrastate,1964,4,4,"system/ideology, subnational predominance, resources",0,0,0,1,0,1,0,1,0
+the Americas,30227,Colombia (indigenous groups),intrastate,2005,3,3,resources,0,0,0,0,0,0,0,1,0
+the Americas,30011,"Colombia (inter-cartel violence, neo-paramilitary groups, left-wing militants)",substate,2013,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+the Americas,30006,"Colombia (neo-paramilitary groups, drug cartels)",intrastate,1983,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+the Americas,32011,Dominican Republic – Haiti,interstate,2009,1,1,other,0,0,0,0,0,0,0,0,1
+the Americas,30007,Ecuador (opposition groups),intrastate,1980,3,3,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+the Americas,32022,El Salvador (Maras),intrastate,2012,3,4,subnational predominance,0,0,0,0,0,1,0,0,0
+the Americas,32012,Guatemala (drug cartels),intrastate,2009,3,3,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+the Americas,32016,Guatemala (opposition),intrastate,1985,3,3,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+the Americas,30053,Guatemala – Belize (territory),interstate,1981,3,2,territory,1,0,0,0,0,0,0,0,0
+the Americas,30066,Haiti (opposition),intrastate,1986,3,3,national power,0,0,0,0,1,0,0,0,0
+the Americas,32019,"Honduras (drug trafficking organizations, organized crime)",intrastate,2012,3,3,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+the Americas,32013,"Honduras (MUCA, MARCA, PARCA, farmers of Bajo Aguán – landowners)",substate,2009,3,3,resources,0,0,0,0,0,0,0,1,0
+the Americas,32017,Honduras (opposition),intrastate,2009,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Americas,32023,Honduras – El Salvador (Isla Conejo),interstate,2013,3,2,territory,1,0,0,0,0,0,0,0,0
+the Americas,32015,Jamaica (drug gangs),intrastate,2010,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+the Americas,30232,Mexico (CNTE et al.),intrastate,2006,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Americas,30256,Mexico (drug cartels),intrastate,2006,5,5,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+the Americas,30052,Mexico (EPR / Guerrero),intrastate,1995,1,0,"autonomy, system/ideology",0,0,1,1,0,0,0,0,0
+the Americas,30051,Mexico (EZLN / Chiapas),intrastate,1994,3,3,"autonomy, system/ideology, resources, other",0,0,1,1,0,0,0,1,1
+the Americas,30055,"Mexico (inter-cartel violence, paramilitary groups)",substate,2005,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+the Americas,30231,Mexico (opposition),intrastate,2006,2,3,national power,0,0,0,0,1,0,0,0,0
+the Americas,30081,Mexico (public security),intrastate,2014,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Americas,33003,Nicaragua (indigenous groups),intrastate,2015,0,3,"autonomy, resources",0,0,1,0,0,0,0,1,0
+the Americas,30269,Nicaragua (militant groups),intrastate,2012,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Americas,30264,Nicaragua (opposition),intrastate,2008,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Americas,30236,Nicaragua – Colombia (sea border),interstate,1825,2,2,"territory, resources",1,0,0,0,0,0,0,1,0
+the Americas,30230,Nicaragua – Costa Rica (Río San Juan),interstate,1858,1,1,territory,1,0,0,0,0,0,0,0,0
+the Americas,30262,Panama (opposition),intrastate,2008,1,0,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+the Americas,30234,"Paraguay (EPP, agrarian movements)",intrastate,1989,3,3,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+the Americas,30263,Peru (opposition movements),intrastate,2008,3,3,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+the Americas,30401,Peru (Shining Path),intrastate,1980,3,3,"system/ideology, subnational predominance, resources",0,0,0,1,0,1,0,1,0
+the Americas,30251,Peru – Chile (border),interstate,1883,1,1,territory,1,0,0,0,0,0,0,0,0
+the Americas,30265,United Kingdom – Chile (Antarctica),interstate,2007,1,1,territory,1,0,0,0,0,0,0,0,0
+the Americas,31009,USA – Cuba (Guantanamo),interstate,1959,1,1,territory,1,0,0,0,0,0,0,0,0
+the Americas,30071,USA – Cuba (system),interstate,1960,2,2,"system/ideology, international power",0,0,0,1,0,0,1,0,0
+the Americas,30233,USA – Mexico (border security),interstate,2005,3,3,other,0,0,0,0,0,0,0,0,1
+the Americas,30235,USA – Venezuela,interstate,2001,2,2,"system/ideology, international power",0,0,0,1,0,0,1,0,0
+the Americas,30001,Venezuela (opposition),intrastate,1992,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Americas,33001,Venezuela – Colombia (border security),interstate,2015,0,2,other,0,0,0,0,0,0,0,0,1
+the Americas,30005,Venezuela – Colombia (Monjes Islands),interstate,1871,1,1,"territory, resources",1,0,0,0,0,0,0,1,0
+the Americas,33002,Venezuela – Guyana,interstate,2015,0,2,territory,1,0,0,0,0,0,0,0,0
+Asia and Oceania,41014,Bangladesh (Chittagong Hill Tracts),intrastate,1971,3,3,"autonomy, subnational predominance, resources",0,0,1,0,0,1,0,1,0
+Asia and Oceania,40453,Bangladesh (inter-militant rivalry / Chittagong Hill Tracts),substate,1997,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40452,Bangladesh (Islamist groups),intrastate,1971,3,3,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+Asia and Oceania,40042,Bangladesh (opposition),intrastate,1991,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40499,Bangladesh (RMG workers),intrastate,2006,3,3,other,0,0,0,0,0,0,0,0,1
+Asia and Oceania,40023,Cambodia (opposition),intrastate,1997,3,3,"system/ideology, national power, resources",0,0,0,1,1,0,0,1,0
+Asia and Oceania,40219,Cambodia – Vietnam,interstate,1969,1,2,territory,1,0,0,0,0,0,0,0,0
+Asia and Oceania,41089,China (Christians),intrastate,1949,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,40073,China (Falun Gong et al.),intrastate,1999,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,40218,China (Han – Hui – Tibetans),substate,1949,2,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40074,China (Hong Kong pro-democracy groups),intrastate,1997,3,2,"autonomy, system/ideology",0,0,1,1,0,0,0,0,0
+Asia and Oceania,42031,China (Inner Mongolia),intrastate,1981,3,3,"autonomy, subnational predominance, resources",0,0,1,0,0,1,0,1,0
+Asia and Oceania,40095,China (opposition),intrastate,1978,2,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,41090,China (socioeconomic protests),intrastate,1978,3,3,"resources, other",0,0,0,0,0,0,0,1,1
+Asia and Oceania,41097,China (Taiwan – opposition),intrastate,2014,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,40076,China (Taiwan),intrastate,1949,2,2,"secession, system/ideology",0,1,0,1,0,0,0,0,0
+Asia and Oceania,40071,China (Tibet),intrastate,1950,3,3,"autonomy, system/ideology, resources",0,0,1,1,0,0,0,1,0
+Asia and Oceania,40072,China (Uyghurs / Xinjiang),intrastate,1949,4,3,"secession, subnational predominance, resources",0,1,0,0,0,1,0,1,0
+Asia and Oceania,40075,China – India,interstate,1954,2,2,"territory, international power, resources",1,0,0,0,0,0,1,1,0
+Asia and Oceania,40029,China – USA,interstate,1949,1,1,"system/ideology, international power",0,0,0,1,0,0,1,0,0
+Asia and Oceania,40091,China – Vietnam et al. (South China Sea),interstate,1949,3,2,"territory, international power, resources",1,0,0,0,0,0,1,1,0
+Asia and Oceania,42022,Fiji (Indo-Fijians – indigenous Fijian ethnonationalists),substate,1970,1,1,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40031,Fiji (opposition),intrastate,1987,1,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40044,Fiji – Tonga (Minerva Reefs),interstate,2005,1,1,territory,1,0,0,0,0,0,0,0,0
+Asia and Oceania,40010,India (GJM et al. / West Bengal),intrastate,1907,2,2,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,40271,India (GNLA et al. / Meghalaya),intrastate,1988,3,3,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,41070,India (Hindus – Christians),substate,1999,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40032,India (Hindus – Muslims),substate,1947,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40306,"India (HPC-D factions / Mizoram, Manipur, Assam)",intrastate,1986,2,3,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,40242,India (inter-ethnic rivalry / Assam),substate,1979,4,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,42006,India (inter-factional rivalry / Nagaland),substate,1988,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40020,India (inter-militant rivalry / Meghalaya),substate,1992,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,41071,India (Islamist militant groups),intrastate,2000,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,40034,India (JeM et al. / Kashmir),intrastate,1947,3,3,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,43001,India (Mafia Raj),intrastate,2007,3,3,"subnational predominance, resources, other",0,0,0,0,0,1,0,1,1
+Asia and Oceania,40270,India (Manipur),intrastate,1964,3,3,"secession, autonomy",0,1,1,0,0,0,0,0,0
+Asia and Oceania,42077,India (Nagas – Assamese Adivasis),substate,2014,3,2,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40187,India (Nagas – Kukis),substate,1992,1,2,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40174,India (Naxalites),intrastate,1997,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,41016,"India (NLFT factions, ATTF / Tripura)",intrastate,1978,3,2,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,40184,India (NSCN factions et al. / Nagaland),intrastate,1947,3,3,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,43000,India (Patels et al.),intrastate,1981,3,3,other,0,0,0,0,0,0,0,0,1
+Asia and Oceania,41086,India (PULF),intrastate,1993,2,2,"autonomy, system/ideology",0,0,1,1,0,0,0,0,0
+Asia and Oceania,40311,India (Sikhs – DSS),substate,2007,3,2,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,41017,India (Sikhs),intrastate,1947,2,3,"secession, autonomy, other",0,1,1,0,0,0,0,0,1
+Asia and Oceania,41010,India (TJAC / Telangana),intrastate,1969,3,2,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,41085,India (ULFA-I et al. / Assam),intrastate,1979,3,3,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,41093,Indonesia (Aceh regional government – opposition / Aceh),substate,2006,3,2,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+Asia and Oceania,40051,Indonesia (Aceh),intrastate,1953,1,1,"autonomy, resources",0,0,1,0,0,0,0,1,0
+Asia and Oceania,41092,Indonesia (Ahmadiyya),substate,1980,2,2,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40052,Indonesia (Islamist militant groups),intrastate,1981,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,40101,Indonesia (Muslims – Christians),substate,1998,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40055,Indonesia (Papua),intrastate,1961,3,3,"secession, resources",0,1,0,0,0,0,0,1,0
+Asia and Oceania,40251,Indonesia – Timor-Leste,interstate,2002,1,1,"territory, other",1,0,0,0,0,0,0,0,1
+Asia and Oceania,40098,Japan – China (East China Sea),interstate,1971,2,2,"territory, international power, resources, other",1,0,0,0,0,0,1,1,1
+Asia and Oceania,40006,Japan – Russia,interstate,1945,2,2,"territory, international power",1,0,0,0,0,0,1,0,0
+Asia and Oceania,40007,Japan – South Korea,interstate,1951,2,1,"territory, other",1,0,0,0,0,0,0,0,1
+Asia and Oceania,42034,Kazakhstan (Islamist militant groups),intrastate,2011,1,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40232,Kazakhstan (opposition),intrastate,2004,1,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40262,Kyrgyzstan (Kumtor Gold Mine),intrastate,2009,1,1,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+Asia and Oceania,42026,Kyrgyzstan (Kyrgyz – Uzbeks),substate,1990,1,1,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+Asia and Oceania,40260,Kyrgyzstan (opposition),intrastate,2005,3,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,42035,"Kyrgyzstan – Uzbekistan, Tajikistan (border communities / Fergana Valley)",interstate,2000,3,3,"territory, international power",1,0,0,0,0,0,1,0,0
+Asia and Oceania,42036,Laos (Christians),intrastate,1975,2,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,40017,"Laos (Hmong, royalists)",intrastate,1975,2,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,41029,"Malaysia (Malay – Chinese, Indian, Indigenous Malaysians)",substate,1946,2,3,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+Asia and Oceania,40015,Malaysia (opposition),intrastate,1969,2,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40024,Malaysia (Sulu Sultanate Supporters / Lahad Datu District),intrastate,2013,3,2,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,40013,"Malaysia – Indonesia, Philippines (Immigrants)",interstate,1998,2,2,other,0,0,0,0,0,0,0,0,1
+Asia and Oceania,40220,Maldives (opposition),intrastate,2003,1,3,national power,0,0,0,0,1,0,0,0,0
+Asia and Oceania,40335,"Myanmar (Arakan Liberation Army, NUFA / Rakhine State)",intrastate,1948,1,1,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,41266,Myanmar (Buddhists – Rohingyas / Rakhine State),substate,2012,3,3,"subnational predominance, other",0,0,0,0,0,1,0,0,1
+Asia and Oceania,40328,"Myanmar (CNA, CNF / Chin State)",intrastate,1988,1,1,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,40043,Myanmar (farmers et al. / Sagaing Region),intrastate,2012,3,3,"resources, other",0,0,0,0,0,0,0,1,1
+Asia and Oceania,40331,"Myanmar (KIA, KIO / Kachin State)",intrastate,1961,4,4,"autonomy, resources",0,0,1,0,0,0,0,1,0
+Asia and Oceania,40500,"Myanmar (KNPP, KnA, KNLP / Kayah State)",intrastate,1948,2,2,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,40320,"Myanmar (KNU, KNLA, DKBA / Karen State, Kayah State)",intrastate,1948,3,3,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,45002,Myanmar (MNDAA / Shan State),substate,1989,1,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+Asia and Oceania,40329,"Myanmar (MNLA, NMSP / Mon State, Kayin State)",intrastate,1948,1,1,secession,0,1,0,0,0,0,0,0,0
+Asia and Oceania,40021,Myanmar (opposition),intrastate,1962,1,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40171,"Myanmar (Rohingyas, ARNO / Rakhine State)",intrastate,1948,1,2,other,0,0,0,0,0,0,0,0,1
+Asia and Oceania,40321,Myanmar (SSA / Shan State),intrastate,1952,3,3,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,40333,"Myanmar (UWSA, NDAA / Shan State)",intrastate,1988,2,2,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,42014,"Nepal (Kiratis / Kosi, Mechi, Sagarmatha)",intrastate,1992,2,3,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,40302,"Nepal (Madhesis, Tharus / Terai)",intrastate,2004,2,3,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,40065,Nepal (opposition),intrastate,2008,1,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,42010,Nepal (right-wing Hindu groups),intrastate,2006,1,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,40061,Nepal – Bhutan,interstate,1985,1,1,other,0,0,0,0,0,0,0,0,1
+Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2,3,"territory, system/ideology, international power",1,0,0,1,0,0,1,0,0
+Asia and Oceania,40008,"North Korea – USA, South Korea, Japan",interstate,1990,2,2,"system/ideology, international power, other",0,0,0,1,0,0,1,0,1
+Asia and Oceania,40244,Pakistan (Baloch nationalists / Balochistan),intrastate,1948,3,4,"secession, resources",0,1,0,0,0,0,0,1,0
+Asia and Oceania,42013,Pakistan (inter-ethnic rivalry / Sindh),substate,1947,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,41091,Pakistan (inter-Islamist rivalry),intrastate,2010,3,3,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+Asia and Oceania,40301,Pakistan (Islamist militant groups),intrastate,2001,5,5,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40313,Pakistan (opposition),intrastate,1998,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40245,Pakistan (Sunni militants – religious groups),substate,1985,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,42012,Pakistan (Taliban – tribes),substate,2001,3,3,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+Asia and Oceania,40035,Pakistan – India,interstate,1947,4,3,"territory, international power, resources",1,0,0,0,0,0,1,1,0
+Asia and Oceania,42045,Papua New Guinea (Bougainville),intrastate,1964,1,2,"autonomy, resources, other",0,0,1,0,0,0,0,1,1
+Asia and Oceania,40036,Papua New Guinea (opposition),intrastate,2011,2,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,41061,Papua New Guinea (socioeconomic protests),intrastate,1995,3,2,"autonomy, resources",0,0,1,0,0,0,0,1,0
+Asia and Oceania,40039,Papua New Guinea (tribal violence),substate,1975,3,3,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+Asia and Oceania,40030,Papua New Guinea (urban tensions),substate,1975,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40003,Philippines (Abu Sayyaf),intrastate,1991,3,3,"secession, system/ideology",0,1,0,1,0,0,0,0,0
+Asia and Oceania,41094,"Philippines (BIFM, BIFF – MILF, government)",intrastate,2008,4,5,"secession, subnational predominance",0,1,0,0,0,1,0,0,0
+Asia and Oceania,40005,"Philippines (CPP, NPA)",intrastate,1968,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,41095,Philippines (MILF – MNLF),substate,2009,3,1,subnational predominance,0,0,0,0,0,1,0,0,0
+Asia and Oceania,40002,Philippines (MILF),intrastate,1977,3,4,"autonomy, system/ideology, resources",0,0,1,1,0,0,0,1,0
+Asia and Oceania,40009,Philippines (MNLF),intrastate,1969,2,3,"secession, system/ideology, resources",0,1,0,1,0,0,0,1,0
+Asia and Oceania,41066,Samoa (landowner protests),intrastate,1946,2,2,autonomy,0,0,1,0,0,0,0,0,0
+Asia and Oceania,40012,Singapore – Malaysia,interstate,1963,1,1,territory,1,0,0,0,0,0,0,0,0
+Asia and Oceania,40204,"Sri Lanka (Buddhists, Sinhalese nationalists – Muslims, Christians)",substate,1948,3,1,system/ideology,0,0,0,1,0,0,0,0,0
+Asia and Oceania,40165,Tajikistan (Gorno-Badakhshan),intrastate,2012,3,1,"autonomy, subnational predominance",0,0,1,0,0,1,0,0,0
+Asia and Oceania,40231,Tajikistan (Islamist militant groups),intrastate,1997,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40026,Tajikistan (opposition),intrastate,1997,2,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,40175,Thailand (Islamist Separatists / Southern Border Provinces),intrastate,1902,3,3,"secession, system/ideology",0,1,0,1,0,0,0,0,0
+Asia and Oceania,41074,Thailand (opposition),intrastate,2006,3,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,41041,Thailand – Cambodia (border),interstate,1954,1,2,"territory, international power",1,0,0,0,0,0,1,0,0
+Asia and Oceania,40327,Thailand – Myanmar,interstate,1948,1,1,"territory, other",1,0,0,0,0,0,0,0,1
+Asia and Oceania,40261,Timor-Leste (FRETILIN – CNRT),intrastate,2006,1,1,national power,0,0,0,0,1,0,0,0,0
+Asia and Oceania,40092,Timor-Leste – Australia,interstate,2002,1,1,resources,0,0,0,0,0,0,0,1,0
+Asia and Oceania,42004,USA – Pakistan,interstate,2003,1,1,other,0,0,0,0,0,0,0,0,1
+Asia and Oceania,41073,Uzbekistan (opposition),intrastate,1991,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+Asia and Oceania,42037,"Uzbekistan – Tajikistan, Kyrgyzstan",interstate,2010,1,1,"international power, resources",0,0,0,0,0,0,1,1,0
+Asia and Oceania,42023,Vietnam (Montagnards),intrastate,1958,2,1,"autonomy, system/ideology",0,0,1,1,0,0,0,0,0
+Asia and Oceania,45001,Vietnam (socioeconomic protests),intrastate,1986,3,3,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+the Middle East and Maghreb,50049,Afghanistan (Kuchi Nomads – Hazara),substate,2007,2,3,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+the Middle East and Maghreb,50064,Afghanistan (Taliban et al.),intrastate,1994,5,5,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,51164,Afghanistan – Pakistan,interstate,1947,2,3,territory,1,0,0,0,0,0,0,0,0
+the Middle East and Maghreb,50061,Algeria (AQIM et al.),intrastate,1989,4,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50062,Algeria (Berbers / Kabylia),intrastate,1963,3,2,"autonomy, system/ideology",0,0,1,1,0,0,0,0,0
+the Middle East and Maghreb,54001,Algeria (Malekites – Mozabites / Ghardaia),substate,2013,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+the Middle East and Maghreb,50401,Algeria (opposition),intrastate,2011,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50361,Bahrain (opposition),intrastate,1975,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50048,Egypt (Bedouin activists),intrastate,2004,1,1,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50302,Egypt (Islamist groups / Sinai Peninsula),intrastate,1992,4,4,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50402,Egypt (Muslims – Christians),substate,1952,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50042,Egypt (opposition),intrastate,1954,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50016,Egypt – Sudan,interstate,1958,1,1,territory,1,0,0,0,0,0,0,0,0
+the Middle East and Maghreb,50033,Iran (Jundallah et al. / Sistan Baluchistan),intrastate,1979,3,3,autonomy,0,0,1,0,0,0,0,0,0
+the Middle East and Maghreb,50010,Iran (opposition),intrastate,1993,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50011,Iran (People\\'s Mujahideen),intrastate,1965,3,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,51013,Iran (PJAK / Kurdish Areas),intrastate,1979,2,3,autonomy,0,0,1,0,0,0,0,0,0
+the Middle East and Maghreb,50034,Iran – Israel,interstate,1979,2,2,"system/ideology, international power",0,0,0,1,0,0,1,0,0
+the Middle East and Maghreb,50009,Iran – UAE,interstate,1971,1,1,territory,1,0,0,0,0,0,0,0,0
+the Middle East and Maghreb,50013,Iran – USA,interstate,1979,2,2,"system/ideology, international power",0,0,0,1,0,0,1,0,0
+the Middle East and Maghreb,50012,"Iran – USA, EU (nuclear program)",interstate,2002,2,2,"international power, other",0,0,0,0,0,0,1,0,1
+the Middle East and Maghreb,50040,Iraq (Kurdistan Regional Government),intrastate,1971,1,1,"autonomy, resources",0,0,1,0,0,0,0,1,0
+the Middle East and Maghreb,50413,Iraq (opposition),intrastate,2011,1,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50014,Iraq (Shiite militant groups),intrastate,2004,3,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,56249,Iraq (Sunni opposition),intrastate,2012,1,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50004,Iraq – Iran,interstate,1969,1,0,territory,1,0,0,0,0,0,0,0,0
+the Middle East and Maghreb,50031,Israel (al-Fatah – Hamas),substate,1994,1,1,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+the Middle East and Maghreb,50047,Israel (Hamas – Salafist groups),substate,2007,2,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50041,Israel (Hamas et al. / Palestinian Territories),intrastate,1988,5,3,"secession, system/ideology, resources",0,1,0,1,0,0,0,1,0
+the Middle East and Maghreb,50015,Israel (Hezbollah),intrastate,1982,3,3,"territory, system/ideology",1,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50121,Israel (PNA / Palestinian Territories),intrastate,1948,3,3,"secession, system/ideology, resources",0,1,0,1,0,0,0,1,0
+the Middle East and Maghreb,50028,Israel – Lebanon,interstate,1948,2,2,"territory, international power",1,0,0,0,0,0,1,0,0
+the Middle East and Maghreb,50029,Jordan (Hamas),intrastate,1994,1,1,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50404,Jordan (opposition),intrastate,2011,3,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50414,Kuwait (Bedouins),intrastate,1960,3,1,other,0,0,0,0,0,0,0,0,1
+the Middle East and Maghreb,50418,Kuwait (opposition),intrastate,2012,3,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50052,Lebanon (Fatah al-Islam et al. – Fatah),substate,2007,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+the Middle East and Maghreb,50039,Lebanon (Fatah al-Islam et al.),intrastate,2006,3,1,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50181,Lebanon (March 14 Alliance – March 8 Alliance),intrastate,2005,1,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,51005,Lebanon (Sunni – Alawite),substate,1975,3,3,subnational predominance,0,0,0,0,0,1,0,0,0
+the Middle East and Maghreb,51006,Lebanon (Sunni militant groups),intrastate,2014,4,4,"secession, system/ideology, subnational predominance",0,1,0,1,0,1,0,0,0
+the Middle East and Maghreb,51044,Libya (Federalists / Cyrenaica),intrastate,2012,2,1,"autonomy, system/ideology",0,0,1,1,0,0,0,0,0
+the Middle East and Maghreb,51400,Libya (inter-tribal),substate,2012,4,4,"subnational predominance, resources",0,0,0,0,0,1,0,1,0
+the Middle East and Maghreb,50405,Libya (opposition),intrastate,2011,5,5,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50035,Mauritania (AQIM),intrastate,2007,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50032,Morocco (AQIM),intrastate,2003,2,2,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50406,Morocco (opposition),intrastate,2011,2,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50063,Morocco (POLISARIO / Western Sahara),intrastate,1975,3,3,secession,0,1,0,0,0,0,0,0,0
+the Middle East and Maghreb,50407,Oman (opposition),intrastate,2011,1,1,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50046,Saudi Arabia (al-Houthi rebels),intrastate,2009,1,0,subnational predominance,0,0,0,0,0,1,0,0,0
+the Middle East and Maghreb,50122,Saudi Arabia (AQAP),intrastate,1990,3,1,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50125,Saudi Arabia (opposition),intrastate,1990,1,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50044,Saudi Arabia (Shiites),intrastate,1979,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50051,Syria (inter-opposition violence),substate,2013,4,3,"system/ideology, subnational predominance, resources",0,0,0,1,0,1,0,1,0
+the Middle East and Maghreb,50417,Syria (Kurdish groups),intrastate,1962,3,3,"autonomy, subnational predominance",0,0,1,0,0,1,0,0,0
+the Middle East and Maghreb,50416,"Syria (NC, Islamist groups – KSC / Kurdish regions)",substate,2012,3,3,"system/ideology, subnational predominance, resources",0,0,0,1,0,1,0,1,0
+the Middle East and Maghreb,50408,Syria (opposition),intrastate,2011,5,5,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50242,Syria – Israel,interstate,1948,3,3,"territory, international power, resources",1,0,0,0,0,0,1,1,0
+the Middle East and Maghreb,50026,Syria – Turkey,interstate,1946,3,3,"territory, international power",1,0,0,0,0,0,1,0,0
+the Middle East and Maghreb,50243,Syria – USA,interstate,2003,2,2,"system/ideology, international power",0,0,0,1,0,0,1,0,0
+the Middle East and Maghreb,50020,"Syria, Iraq et al. (IS)",intrastate,2014,5,5,"system/ideology, resources",0,0,0,1,0,0,0,1,0
+the Middle East and Maghreb,50410,Tunisia (AQIM et al.),intrastate,2011,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50409,Tunisia (opposition),intrastate,2010,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50419,Turkey (Huda Par – PKK / Kurdish Regions),substate,1992,3,3,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50055,Turkey (opposition groups),intrastate,2013,3,3,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50241,Turkey (PKK),intrastate,1974,3,5,autonomy,0,0,1,0,0,0,0,0,0
+the Middle East and Maghreb,50025,Turkey – Iraq,interstate,1979,2,1,international power,0,0,0,0,0,0,1,0,0
+the Middle East and Maghreb,50235,Turkey – Russia,interstate,2015,0,3,international power,0,0,0,0,0,0,1,0,0
+the Middle East and Maghreb,50412,Yemen (AQAP – al-Houthi),intrastate,2010,4,3,"system/ideology, subnational predominance",0,0,0,1,0,1,0,0,0
+the Middle East and Maghreb,50244,"Yemen (AQAP, Ansar al Sharia)",intrastate,1992,5,4,system/ideology,0,0,0,1,0,0,0,0,0
+the Middle East and Maghreb,50411,Yemen (opposition),intrastate,2011,3,0,"system/ideology, national power",0,0,0,1,1,0,0,0,0
+the Middle East and Maghreb,50045,Yemen (SMM / South Yemen),intrastate,2009,3,3,secession,0,1,0,0,0,0,0,0,0
+the Middle East and Maghreb,50450,Yemen (tribes / Ma\\'rib),intrastate,2012,3,3,autonomy,0,0,1,0,0,0,0,0,0
+the Middle East and Maghreb,50023,"Yemen, Saudi Arabia (al-Houthi)",intrastate,2004,5,5,"national power, subnational predominance",0,0,0,0,1,1,0,0,0

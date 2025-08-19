@@ -1,0 +1,1013 @@
+,Obs,region,ID,conflict,type,start,year,intensity,autonomy,international_power,national_power,other,resources,secession,subnational_predominance,system_ideology,territory,decolonization,items,state1,state2
+0,1,Europe,10001,Georgia – Russia,interstate,1992,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,GEO,RUS
+1,2,Europe,10001,Georgia – Russia ,interstate,1992,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,GEO,RUS
+2,3,Europe,10001,Georgia – Russia,interstate,1992,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,GEO,RUS
+3,4,Europe,10001,Georgia – Russia,interstate,1992,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,GEO,RUS
+4,5,Europe,10001,Georgia – Russia,interstate,1992,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,GEO,RUS
+5,6,Europe,10001,Georgia – Russia,interstate,1992,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,GEO,RUS
+6,7,Europe,10001,Georgia – Russia,interstate,1992,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,GEO,RUS
+7,8,Europe,10001,Georgia – Russia,interstate,1992,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,GEO,RUS
+8,57,Europe,10022,Armenia – Türkiye,interstate,1991,2023,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,international power;other,ARM,TUR
+9,58,Europe,10022,Armenia – Türkiye,interstate,1991,2022,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,international power;other,ARM,TUR
+10,59,Europe,10022,Armenia – Türkiye,interstate,1991,2021,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,international power;other,ARM,TUR
+11,60,Europe,10022,Armenia – Türkiye,interstate,1991,2020,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,ARM,TUR
+12,61,Europe,10022,Armenia – Türkiye,interstate,1991,2019,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,ARM,TUR
+13,62,Europe,10022,Armenia – Türkiye,interstate,1991,2018,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,ARM,TUR
+14,63,Europe,10022,Armenia – Türkiye,interstate,1991,2017,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,ARM,TUR
+15,64,Europe,10022,Armenia – Türkiye,interstate,1991,2016,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,ARM,TUR
+16,65,Europe,10024,Belarus ,interstate,1994,2023,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,national power;system/ideology,BLR,NAM
+17,81,Europe,10034,Norway – Russia ,interstate,2001,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,NOR,RUS
+18,82,Europe,10034,Norway – Russia ,interstate,2001,2022,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,NOR,RUS
+19,83,Europe,10034,Norway – Russia ,interstate,2001,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,NOR,RUS
+20,84,Europe,10034,Norway – Russia ,interstate,2001,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,NOR,RUS
+21,85,Europe,10034,Norway – Russia ,interstate,2001,2019,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,NOR,RUS
+22,86,Europe,10034,Norway – Russia ,interstate,2001,2018,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,NOR,RUS
+23,87,Europe,10034,Norway – Russia ,interstate,2001,2017,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,NOR,RUS
+24,88,Europe,10034,Norway – Russia ,interstate,2001,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,NOR,RUS
+25,97,Europe,10038,Estonia – Russia,interstate,1991,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,EST,RUS
+26,98,Europe,10038,Estonia – Russia,interstate,1991,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,EST,RUS
+27,99,Europe,10038,Estonia – Russia,interstate,1991,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,EST,RUS
+28,100,Europe,10038,Estonia – Russia,interstate,1994,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,EST,RUS
+29,101,Europe,10038,Estonia – Russia,interstate,1994,2019,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,EST,RUS
+30,102,Europe,10038,Estonia – Russia,interstate,1994,2018,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,EST,RUS
+31,103,Europe,10038,Estonia – Russia,interstate,1994,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,EST,RUS
+32,104,Europe,10038,Estonia – Russia,interstate,1994,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,EST,RUS
+33,137,Europe,10073,"EU, USA – Russia",interstate,2007,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,REU,RUS
+34,137,Europe,10073,"EU, USA – Russia",interstate,2007,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,RUS
+35,138,Europe,10073,"EU, USA, – Russia",interstate,2007,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,REU,RUS
+36,138,Europe,10073,"EU, USA, – Russia",interstate,2007,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,RUS
+37,138,Europe,10073,"EU, USA, – Russia",interstate,2007,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,GBR,RUS
+38,139,Europe,10073,"EU, USA – Russia",interstate,2007,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,REU,RUS
+39,139,Europe,10073,"EU, USA – Russia",interstate,2007,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,RUS
+40,140,Europe,10073,"EU, USA – Russia",interstate,2007,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,REU,RUS
+41,140,Europe,10073,"EU, USA – Russia",interstate,2007,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,RUS
+42,141,Europe,10073,"EU, USA – Russia",interstate,2007,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,REU,RUS
+43,141,Europe,10073,"EU, USA – Russia",interstate,2007,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,RUS
+44,142,Europe,10073,"EU, USA – Russia",interstate,2007,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,REU,RUS
+45,142,Europe,10073,"EU, USA – Russia",interstate,2007,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,RUS
+46,143,Europe,10073,"EU, USA – Russia",interstate,2007,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,REU,RUS
+47,143,Europe,10073,"EU, USA – Russia",interstate,2007,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,RUS
+48,144,Europe,10073,"EU, USA – Russia",interstate,2007,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,REU,RUS
+49,144,Europe,10073,"EU, USA – Russia",interstate,2007,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,RUS
+50,161,Europe,10083,Spain – United Kingdom ,interstate,1954,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ESP,GBR
+51,162,Europe,10083,Spain – United Kingdom ,interstate,1954,2022,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ESP,GBR
+52,163,Europe,10083,Spain – United Kingdom ,interstate,1954,2021,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ESP,GBR
+53,164,Europe,10083,Spain – United Kingdom ,interstate,1954,2020,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ESP,GBR
+54,165,Europe,10083,Spain – United Kingdom ,interstate,1954,2019,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ESP,GBR
+55,166,Europe,10083,Spain – United Kingdom ,interstate,1954,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ESP,GBR
+56,167,Europe,10083,Spain – United Kingdom ,interstate,1954,2017,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ESP,GBR
+57,168,Europe,10083,Spain – United Kingdom ,interstate,1954,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ESP,GBR
+58,185,Europe,10103,Croatia – Slovenia ,interstate,1991,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HRV,SVN
+59,186,Europe,10103,Croatia – Slovenia ,interstate,1991,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HRV,SVN
+60,187,Europe,10103,Croatia – Slovenia ,interstate,1991,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HRV,SVN
+61,188,Europe,10103,Croatia – Slovenia ,interstate,1991,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HRV,SVN
+62,189,Europe,10103,Croatia – Slovenia ,interstate,1991,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HRV,SVN
+63,190,Europe,10103,Croatia – Slovenia ,interstate,1991,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HRV,SVN
+64,191,Europe,10103,Croatia – Slovenia ,interstate,1991,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HRV,SVN
+65,192,Europe,10103,Croatia – Slovenia ,interstate,1991,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HRV,SVN
+66,209,Europe,10131,Kosovo – Serbia,interstate,1989,2023,3.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+67,210,Europe,10131,Kosovo – Serbia,interstate,1989,2022,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+68,211,Europe,10131,Kosovo – Serbia,interstate,1989,2021,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+69,212,Europe,10131,Kosovo – Serbia,interstate,1989,2020,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+70,213,Europe,10131,Kosovo – Serbia,interstate,1989,2019,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+71,214,Europe,10131,Kosovo – Serbia,interstate,1989,2018,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+72,215,Europe,10131,Kosovo – Serbia,interstate,1989,2017,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+73,216,Europe,10131,Kosovo – Serbia,interstate,1989,2016,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+74,241,Europe,10183,Latvia – Russia,interstate,1991,2023,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,LVA,RUS
+75,242,Europe,10183,Latvia – Russia,interstate,1991,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,LVA,RUS
+76,243,Europe,10183,Latvia – Russia,interstate,1994,2021,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,LVA,RUS
+77,244,Europe,10183,Latvia – Russia,interstate,1994,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,LVA,RUS
+78,245,Europe,10183,Latvia – Russia,interstate,1994,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,LVA,RUS
+79,246,Europe,10183,Latvia – Russia,interstate,1994,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,LVA,RUS
+80,247,Europe,10183,Latvia – Russia,interstate,1994,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,LVA,RUS
+81,248,Europe,10183,Latvia – Russia,interstate,1994,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,LVA,RUS
+82,257,Europe,10192,Armenia – Azerbaijan,interstate,1987,2023,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARM,AZE
+83,258,Europe,10192,Armenia – Azerbaijan,interstate,1987,2022,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARM,AZE
+84,259,Europe,10192,Armenia – Azerbaijan,interstate,1987,2021,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARM,AZE
+85,260,Europe,10192,Armenia – Azerbaijan,interstate,1987,2020,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARM,AZE
+86,261,Europe,10192,Armenia – Azerbaijan,interstate,1987,2019,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARM,AZE
+87,262,Europe,10192,Armenia – Azerbaijan,interstate,1987,2018,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARM,AZE
+88,263,Europe,10192,Armenia – Azerbaijan,interstate,1987,2017,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARM,AZE
+89,264,Europe,10192,Armenia – Azerbaijan,interstate,1987,2016,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARM,AZE
+90,273,Europe,10202,Greece – Türkiye ,interstate,1973,2023,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other;territory,GRC,TUR
+91,274,Europe,10202,Greece – Türkiye ,interstate,1973,2022,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,GRC,TUR
+92,275,Europe,10202,Greece – Türkiye ,interstate,1973,2021,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,GRC,TUR
+93,276,Europe,10202,Greece – Türkiye,interstate,1973,2020,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,GRC,TUR
+94,277,Europe,10202,Greece – Türkiye,interstate,1973,2019,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other,GRC,TUR
+95,278,Europe,10202,Greece – Türkiye,interstate,1973,2018,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other,GRC,TUR
+96,279,Europe,10202,Greece – Türkiye,interstate,1973,2017,-99.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other,GRC,TUR
+97,280,Europe,10202,Greece – Türkiye,interstate,1973,2016,-99.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other,GRC,TUR
+98,297,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,CYP,TUR
+99,297,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,CYP,LBY
+100,297,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,GRC,TUR
+101,297,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,GRC,LBY
+102,298,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,CYP,TUR
+103,298,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,CYP,LBY
+104,298,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,GRC,TUR
+105,298,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,GRC,LBY
+106,299,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,CYP,TUR
+107,299,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,GRC,TUR
+108,300,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,iternational power,CYP,TUR
+109,300,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,iternational power,GRC,TUR
+110,301,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2019,0.0,na,na,na,na,na,na,na,na,na,0.0,na,CYP,TUR
+111,301,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2019,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GRC,TUR
+112,302,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2018,0.0,na,na,na,na,na,na,na,na,na,0.0,na,CYP,TUR
+113,302,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2018,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GRC,TUR
+114,303,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,CYP,TUR
+115,303,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GRC,TUR
+116,304,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,CYP,TUR
+117,304,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GRC,TUR
+118,305,Europe,10231,Russia – Ukraine,interstate,2003,2023,5.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,international power;resources;system/ideology;territory,RUS,UKR
+119,306,Europe,10231,Russia – Ukraine,interstate,2003,2022,5.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,international power;resources;system/ideology;territory,RUS,UKR
+120,307,Europe,10231,Russia – Ukraine,interstate,2003,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,RUS,UKR
+121,308,Europe,10231,Russia – Ukraine,interstate,2003,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,UKR
+122,309,Europe,10231,Russia – Ukraine,interstate,2003,2019,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,UKR
+123,310,Europe,10231,Russia – Ukraine,interstate,2003,2018,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,UKR
+124,311,Europe,10231,Russia – Ukraine,interstate,2003,2017,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,UKR
+125,312,Europe,10231,Russia – Ukraine,interstate,2003,2016,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,UKR
+126,313,Europe,11030,France – United Kingdom ,interstate,2021,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,FRA,GBR
+127,314,Europe,11030,France – United Kingdom ,interstate,2021,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,FRA,GBR
+128,315,Europe,11030,France – United Kingdom ,interstate,2021,2021,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,FRA,GBR
+129,316,Europe,11030,France – United Kingdom ,interstate,2021,2020,0.0,na,na,na,na,na,na,na,na,na,0.0,na,FRA,GBR
+130,317,Europe,11030,France – United Kingdom ,interstate,2021,2019,0.0,na,na,na,na,na,na,na,na,na,0.0,na,FRA,GBR
+131,318,Europe,11030,France – United Kingdom ,interstate,2021,2018,0.0,na,na,na,na,na,na,na,na,na,0.0,na,FRA,GBR
+132,319,Europe,11030,France – United Kingdom ,interstate,2021,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,FRA,GBR
+133,320,Europe,11030,France – United Kingdom ,interstate,2021,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,FRA,GBR
+134,449,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,BDI,RWA
+135,450,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,BDI,RWA
+136,451,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2021,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,BDI,RWA
+137,452,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,BDI,RWA
+138,453,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,BDI,RWA
+139,454,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,BDI,RWA
+140,455,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,BDI,RWA
+141,456,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,BDI,RWA
+142,633,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,COG,RWA
+143,634,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,COG,RWA
+144,635,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2021,na,na,na,na,na,na,na,na,na,na,0.0,na,COG,RWA
+145,636,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2020,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,COG,RWA
+146,637,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,COG,RWA
+147,638,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,COG,RWA
+148,639,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,COG,RWA
+149,640,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,COG,RWA
+150,841,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SSD,SDN
+151,842,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SSD,SDN
+152,843,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SSD,SDN
+153,844,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SSD,SDN
+154,845,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2019,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SSD,SDN
+155,846,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2018,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SSD,SDN
+156,847,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2017,3.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SSD,SDN
+157,848,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2016,3.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SSD,SDN
+158,897,sub-Saharan Africa,20951,South Sudan ,interstate,2011,2023,5.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,resources;subnational predominance,SSD,NAM
+159,969,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,ETH
+160,969,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,SDN
+161,970,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,ETH
+162,970,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,SDN
+163,971,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2021,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,ETH
+164,971,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2021,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,SDN
+165,972,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2020,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,ETH
+166,972,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2020,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,SDN
+167,973,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2019,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,ETH
+168,973,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2019,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,SDN
+169,974,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2018,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,ETH
+170,974,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2018,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,SDN
+171,975,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2017,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,ETH
+172,975,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2017,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,SDN
+173,976,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,ETH
+174,976,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,EGY,SDN
+175,993,sub-Saharan Africa,21210,Sudan ,interstate,2011,2023,5.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,national power,SDN,NAM
+176,1001,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,KEN,SOM
+177,1002,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,KEN,SOM
+178,1003,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,KEN,SOM
+179,1004,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2020,na,na,na,na,na,na,na,na,na,na,0.0,na,KEN,SOM
+180,1005,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2019,na,na,na,na,na,na,na,na,na,na,0.0,na,KEN,SOM
+181,1006,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2018,na,na,na,na,na,na,na,na,na,na,0.0,na,KEN,SOM
+182,1007,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2017,na,na,na,na,na,na,na,na,na,na,0.0,na,KEN,SOM
+183,1008,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2016,na,na,na,na,na,na,na,na,na,na,0.0,na,KEN,SOM
+184,1017,sub-Saharan Africa,21310,Eritrea ,interstate,1999,2023,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,autonomy,ERI,NAM
+185,1025,sub-Saharan Africa,21312,Djibouti ,interstate,2011,2023,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,national power;system/ideology,DJI,NAM
+186,1041,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2023,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,UGA
+187,1042,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,UGA
+188,1043,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2021,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,UGA
+189,1044,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RWA,UGA
+190,1045,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RWA,UGA
+191,1046,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2018,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RWA,UGA
+192,1047,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,RWA,UGA
+193,1048,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,RWA,UGA
+194,1049,sub-Saharan Africa,23678,Ethiopia ,interstate,2017,2023,3.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,resources;subnational predominance,ETH,NAM
+195,1065,sub-Saharan Africa,25002,South Sudan ,interstate,2011,2023,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,national power;system/ideology,SSD,NAM
+196,1185,the Americas,30053,Belize – Guatemala,interstate,1981,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,BLZ,GTM
+197,1186,the Americas,30053,Belize – Guatemala,interstate,1981,2022,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,BLZ,GTM
+198,1187,the Americas,30053,Belize – Guatemala,interstate,1981,2021,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,BLZ,GTM
+199,1188,the Americas,30053,Belize – Guatemala,interstate,1981,2020,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,BLZ,GTM
+200,1189,the Americas,30053,Belize – Guatemala,interstate,1981,2019,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,BLZ,GTM
+201,1190,the Americas,30053,Belize – Guatemala,interstate,1981,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,BLZ,GTM
+202,1191,the Americas,30053,Belize – Guatemala,interstate,1981,2017,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,BLZ,GTM
+203,1192,the Americas,30053,Belize – Guatemala,interstate,1981,2016,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,BLZ,GTM
+204,1201,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,ARG,GBR
+205,1202,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,ARG,GBR
+206,1203,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,ARG,GBR
+207,1204,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,ARG,GBR
+208,1205,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2019,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,ARG,GBR
+209,1206,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2018,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,ARG,GBR
+210,1207,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2017,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,ARG,GBR
+211,1208,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,ARG,GBR
+212,1225,the Americas,30071,Cuba – USA ,interstate,1960,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,CUB,USA
+213,1226,the Americas,30071,Cuba – USA ,interstate,1960,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,CUB,USA
+214,1227,the Americas,30071,Cuba – USA ,interstate,1960,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,CUB,USA
+215,1228,the Americas,30071,Cuba – USA ,interstate,1960,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CUB,USA
+216,1229,the Americas,30071,Cuba – USA ,interstate,1960,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CUB,USA
+217,1230,the Americas,30071,Cuba – USA ,interstate,1960,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CUB,USA
+218,1231,the Americas,30071,Cuba – USA ,interstate,1960,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CUB,USA
+219,1232,the Americas,30071,Cuba – USA ,interstate,1960,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CUB,USA
+220,1297,the Americas,30233,"Mexico, USA ",interstate,2005,2023,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,MEX,NAM
+221,1297,the Americas,30233,"Mexico, USA ",interstate,2005,2023,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,USA,NAM
+222,1299,the Americas,30233,Mexico – USA ,interstate,2005,2021,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,MEX,USA
+223,1300,the Americas,30233,Mexico – USA ,interstate,2005,2020,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,MEX,USA
+224,1301,the Americas,30233,Mexico – USA ,interstate,2005,2019,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,MEX,USA
+225,1302,the Americas,30233,Mexico – USA ,interstate,2005,2018,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,MEX,USA
+226,1303,the Americas,30233,Mexico – USA ,interstate,2005,2017,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,MEX,USA
+227,1304,the Americas,30233,Mexico – USA ,interstate,2005,2016,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,MEX,USA
+228,1313,the Americas,30235,USA – Venezuela,interstate,2001,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,VEN
+229,1314,the Americas,30235,USA – Venezuela,interstate,2001,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,VEN
+230,1315,the Americas,30235,USA – Venezuela,interstate,2001,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,VEN
+231,1316,the Americas,30235,USA – Venezuela,interstate,2001,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,VEN
+232,1317,the Americas,30235,USA – Venezuela,interstate,2001,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,VEN
+233,1318,the Americas,30235,USA – Venezuela,interstate,2001,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,VEN
+234,1319,the Americas,30235,USA – Venezuela,interstate,2001,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,VEN
+235,1320,the Americas,30235,USA – Venezuela,interstate,2001,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,VEN
+236,1321,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,COL,NIC
+237,1322,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,COL,NIC
+238,1323,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2021,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,COL,NIC
+239,1324,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,COL,NIC
+240,1325,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2019,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,COL,NIC
+241,1326,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2018,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,COL,NIC
+242,1327,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2017,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,COL,NIC
+243,1328,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2016,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,COL,NIC
+244,1369,the Americas,30265,Chile – United Kingdom ,interstate,2007,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CHL,GBR
+245,1370,the Americas,30265,Chile – United Kingdom ,interstate,2007,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CHL,GBR
+246,1371,the Americas,30265,Chile – United Kingdom ,interstate,2007,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CHL,GBR
+247,1372,the Americas,30265,Chile – United Kingdom ,interstate,2007,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CHL,GBR
+248,1373,the Americas,30265,Chile – United Kingdom ,interstate,2007,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CHL,GBR
+249,1374,the Americas,30265,Chile – United Kingdom ,interstate,2007,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CHL,GBR
+250,1375,the Americas,30265,Chile – United Kingdom ,interstate,2007,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CHL,GBR
+251,1376,the Americas,30265,Chile – United Kingdom ,interstate,2007,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CHL,GBR
+252,1425,the Americas,31009,Cuba – USA ,interstate,1959,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CUB,USA
+253,1426,the Americas,31009,Cuba – USA ,interstate,1959,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CUB,USA
+254,1427,the Americas,31009,Cuba – USA ,interstate,1959,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CUB,USA
+255,1428,the Americas,31009,Cuba – USA ,interstate,1959,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CUB,USA
+256,1429,the Americas,31009,Cuba – USA ,interstate,1959,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CUB,USA
+257,1430,the Americas,31009,Cuba – USA ,interstate,1959,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CUB,USA
+258,1431,the Americas,31009,Cuba – USA ,interstate,1959,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CUB,USA
+259,1432,the Americas,31009,Cuba – USA ,interstate,1959,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,CUB,USA
+260,1433,the Americas,31055,Bolivia – Chile ,interstate,1883,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,BOL,CHL
+261,1434,the Americas,31055,Bolivia – Chile ,interstate,1883,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,BOL,CHL
+262,1435,the Americas,31055,Bolivia – Chile ,interstate,1883,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,BOL,CHL
+263,1436,the Americas,31055,Bolivia – Chile ,interstate,1883,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,BOL,CHL
+264,1437,the Americas,31055,Bolivia – Chile ,interstate,1883,2019,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,BOL,CHL
+265,1438,the Americas,31055,Bolivia – Chile ,interstate,1883,2018,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,BOL,CHL
+266,1439,the Americas,31055,Bolivia – Chile ,interstate,1883,2017,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,BOL,CHL
+267,1440,the Americas,31055,Bolivia – Chile ,interstate,1883,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,BOL,CHL
+268,1449,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2023,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,other;resources,DOM,HTI
+269,1450,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2022,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,DOM,HTI
+270,1451,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2021,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,DOM,HTI
+271,1452,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2020,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,DOM,HTI
+272,1453,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2019,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,DOM,HTI
+273,1454,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2018,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,DOM,HTI
+274,1455,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2017,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,DOM,HTI
+275,1456,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2016,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,DOM,HTI
+276,1521,the Americas,32023,Honduras – El Salvador ,interstate,2013,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HND,SLV
+277,1522,the Americas,32023,Honduras – El Salvador ,interstate,2013,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HND,SLV
+278,1523,the Americas,32023,Honduras – El Salvador ,interstate,2013,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HND,SLV
+279,1524,the Americas,32023,Honduras – El Salvador ,interstate,2013,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HND,SLV
+280,1525,the Americas,32023,Honduras – El Salvador ,interstate,2013,2019,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HND,SLV
+281,1526,the Americas,32023,Honduras – El Salvador ,interstate,2013,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HND,SLV
+282,1527,the Americas,32023,Honduras – El Salvador ,interstate,2013,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HND,SLV
+283,1528,the Americas,32023,Honduras – El Salvador ,interstate,2013,2016,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,HND,SLV
+284,1577,the Americas,33001,Colombia – Venezuela ,interstate,2015,2023,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,COL,VEN
+285,1578,the Americas,33001,Colombia – Venezuela ,interstate,2015,2022,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,COL,VEN
+286,1579,the Americas,33001,Colombia – Venezuela ,interstate,2015,2021,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,COL,VEN
+287,1580,the Americas,33001,Colombia – Venezuela ,interstate,2015,2020,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,COL,VEN
+288,1581,the Americas,33001,Colombia – Venezuela ,interstate,2015,2019,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,COL,VEN
+289,1582,the Americas,33001,Colombia – Venezuela ,interstate,2015,2018,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,COL,VEN
+290,1583,the Americas,33001,Colombia – Venezuela ,interstate,2015,2017,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,COL,VEN
+291,1584,the Americas,33001,Colombia – Venezuela ,interstate,2015,2016,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,COL,VEN
+292,1585,the Americas,33002,Guyana – Venezuela,interstate,2015,2023,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,GUY,VEN
+293,1586,the Americas,33002,Guyana – Venezuela,interstate,2015,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GUY,VEN
+294,1587,the Americas,33002,Guyana – Venezuela,interstate,2015,2021,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GUY,VEN
+295,1588,the Americas,33002,Guyana – Venezuela,interstate,2015,2020,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GUY,VEN
+296,1589,the Americas,33002,Guyana – Venezuela,interstate,2015,2019,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GUY,VEN
+297,1590,the Americas,33002,Guyana – Venezuela,interstate,2015,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GUY,VEN
+298,1591,the Americas,33002,Guyana – Venezuela,interstate,2015,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GUY,VEN
+299,1592,the Americas,33002,Guyana – Venezuela,interstate,2015,2016,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GUY,VEN
+300,1617,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,international power;system/ideology;territory,PRK,KOR
+301,1618,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,international power;system/ideology;territory,PRK,KOR
+302,1619,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,international power;system/ideology;territory,PRK,KOR
+303,1620,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,PRK,KOR
+304,1621,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,PRK,KOR
+305,1622,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,PRK,KOR
+306,1623,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,PRK,KOR
+307,1624,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,PRK,KOR
+308,1633,Asia and Oceania,40006,Japan – Russia,interstate,1945,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,JPN,RUS
+309,1634,Asia and Oceania,40006,Japan – Russia,interstate,1945,2022,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,JPN,RUS
+310,1635,Asia and Oceania,40006,Japan – Russia,interstate,1945,2021,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,JPN,RUS
+311,1636,Asia and Oceania,40006,Japan – Russia,interstate,1945,2020,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,RUS
+312,1637,Asia and Oceania,40006,Japan – Russia,interstate,1945,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,RUS
+313,1638,Asia and Oceania,40006,Japan – Russia,interstate,1945,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,RUS
+314,1639,Asia and Oceania,40006,Japan – Russia,interstate,1945,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,RUS
+315,1640,Asia and Oceania,40006,Japan – Russia,interstate,1945,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,RUS
+316,1641,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2023,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,JPN,KOR
+317,1642,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2022,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,JPN,KOR
+318,1643,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2021,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,JPN,KOR
+319,1644,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2020,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,JPN,KOR
+320,1645,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2019,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,JPN,KOR
+321,1646,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2018,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,JPN,KOR
+322,1647,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2017,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,JPN,KOR
+323,1648,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2016,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,JPN,KOR
+324,1649,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2023,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,JPN,PRK
+325,1649,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2023,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,KOR,PRK
+326,1649,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2023,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,USA,PRK
+327,1650,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2022,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,JPN,PRK
+328,1650,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2022,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,KOR,PRK
+329,1650,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2022,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,USA,PRK
+330,1651,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2021,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,JPN,PRK
+331,1651,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2021,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,KOR,PRK
+332,1651,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2021,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,USA,PRK
+333,1652,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2020,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,JPN,PRK
+334,1652,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2020,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,KOR,PRK
+335,1652,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2020,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,PRK
+336,1653,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2019,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,JPN,PRK
+337,1653,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2019,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,KOR,PRK
+338,1653,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2019,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,PRK
+339,1654,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2018,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,JPN,PRK
+340,1654,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2018,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,KOR,PRK
+341,1654,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2018,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,PRK
+342,1655,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2017,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,JPN,PRK
+343,1655,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2017,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,KOR,PRK
+344,1655,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2017,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,PRK
+345,1656,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2016,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,JPN,PRK
+346,1656,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2016,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,KOR,PRK
+347,1656,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2016,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,PRK
+348,1665,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,MYS,SGP
+349,1666,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,MYS,SGP
+350,1667,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,MYS,SGP
+351,1668,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,MYS,SGP
+352,1669,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,MYS,SGP
+353,1670,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,MYS,SGP
+354,1671,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,MYS,SGP
+355,1672,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,MYS,SGP
+356,1697,Asia and Oceania,40029,China – USA,interstate,1949,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,CHN,USA
+357,1698,Asia and Oceania,40029,China – USA,interstate,1949,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,CHN,USA
+358,1699,Asia and Oceania,40029,China – USA,interstate,1949,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,CHN,USA
+359,1700,Asia and Oceania,40029,China – USA,interstate,1949,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CHN,USA
+360,1701,Asia and Oceania,40029,China – USA,interstate,1949,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CHN,USA
+361,1702,Asia and Oceania,40029,China – USA,interstate,1949,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CHN,USA
+362,1703,Asia and Oceania,40029,China – USA,interstate,1949,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CHN,USA
+363,1704,Asia and Oceania,40029,China – USA,interstate,1949,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,CHN,USA
+364,1737,Asia and Oceania,40035,India – Pakistan,interstate,1947,2023,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,IND,PAK
+365,1738,Asia and Oceania,40035,India – Pakistan,interstate,1947,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,IND,PAK
+366,1739,Asia and Oceania,40035,India – Pakistan,interstate,1947,2021,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,IND,PAK
+367,1740,Asia and Oceania,40035,India – Pakistan,interstate,1947,2020,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,PAK
+368,1741,Asia and Oceania,40035,India – Pakistan,interstate,1947,2019,4.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,PAK
+369,1742,Asia and Oceania,40035,India – Pakistan,interstate,1947,2018,4.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,PAK
+370,1743,Asia and Oceania,40035,India – Pakistan,interstate,1947,2017,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,PAK
+371,1744,Asia and Oceania,40035,India – Pakistan,interstate,1947,2016,4.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,PAK
+372,1849,Asia and Oceania,40075,China – India,interstate,1954,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,IND
+373,1850,Asia and Oceania,40075,China – India,interstate,1954,2022,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,IND
+374,1851,Asia and Oceania,40075,China – India,interstate,1954,2021,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,IND
+375,1852,Asia and Oceania,40075,China – India,interstate,1954,2020,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,IND
+376,1853,Asia and Oceania,40075,China – India,interstate,1954,2019,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,IND
+377,1854,Asia and Oceania,40075,China – India,interstate,1954,2018,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,IND
+378,1855,Asia and Oceania,40075,China – India,interstate,1954,2017,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,IND
+379,1856,Asia and Oceania,40075,China – India,interstate,1954,2016,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,IND
+380,1865,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,VNM
+381,1866,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,VNM
+382,1867,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,VNM
+383,1868,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2020,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,VNM
+384,1869,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2019,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,VNM
+385,1870,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2018,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,VNM
+386,1871,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2017,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,VNM
+387,1872,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2016,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,VNM
+388,1873,Asia and Oceania,40098,China – Japan ,interstate,1971,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,JPN
+389,1874,Asia and Oceania,40098,China – Japan ,interstate,1971,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,JPN
+390,1875,Asia and Oceania,40098,China – Japan ,interstate,1971,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,CHN,JPN
+391,1876,Asia and Oceania,40098,China – Japan ,interstate,1971,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,JPN
+392,1877,Asia and Oceania,40098,China – Japan ,interstate,1971,2019,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,JPN
+393,1878,Asia and Oceania,40098,China – Japan ,interstate,1971,2018,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,JPN
+394,1879,Asia and Oceania,40098,China – Japan ,interstate,1971,2017,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,JPN
+395,1880,Asia and Oceania,40098,China – Japan ,interstate,1971,2016,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,CHN,JPN
+396,1889,Asia and Oceania,40103,China – South Korea,interstate,2003,2023,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;other;resources;territory,CHN,KOR
+397,1890,Asia and Oceania,40103,China – South Korea,interstate,2003,2022,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;other;resources;territory,CHN,KOR
+398,1891,Asia and Oceania,40103,China – South Korea,interstate,2003,2021,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;other;resources;territory,CHN,KOR
+399,1892,Asia and Oceania,40103,China – South Korea,interstate,2003,2020,na,na,na,na,na,na,na,na,na,na,0.0,na,CHN,KOR
+400,1893,Asia and Oceania,40103,China – South Korea,interstate,2003,2019,na,na,na,na,na,na,na,na,na,na,0.0,na,CHN,KOR
+401,1894,Asia and Oceania,40103,China – South Korea,interstate,2003,2018,na,na,na,na,na,na,na,na,na,na,0.0,na,CHN,KOR
+402,1895,Asia and Oceania,40103,China – South Korea,interstate,2003,2017,na,na,na,na,na,na,na,na,na,na,0.0,na,CHN,KOR
+403,1896,Asia and Oceania,40103,China – South Korea,interstate,2003,2016,na,na,na,na,na,na,na,na,na,na,0.0,na,CHN,KOR
+404,2025,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2023,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,IDN,TLS
+405,2026,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2022,-99.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,IDN,TLS
+406,2027,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2021,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other;territory,IDN,TLS
+407,2028,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2020,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,IDN,TLS
+408,2029,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2019,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,IDN,TLS
+409,2030,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2018,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,IDN,TLS
+410,2031,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2017,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,IDN,TLS
+411,2032,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2016,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,IDN,TLS
+412,2337,Asia and Oceania,42035,Kyrgyzstan – Uzbekistan – Tajikistan ,interstate,2000,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,KGZ,UZB
+413,2338,Asia and Oceania,42035,Kyrgyzstan – Uzbekistan – Tajikistan ,interstate,2000,2022,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,KGZ,UZB
+414,2409,WANA,50009,Iran – ARE,interstate,1971,2023,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,IRN,ARE
+415,2410,WANA,50009,Iran – ARE,interstate,1971,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,IRN,ARE
+416,2411,WANA,50009,Iran – ARE,interstate,1971,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,IRN,ARE
+417,2412,WANA,50009,Iran – ARE,interstate,1971,2020,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,IRN,ARE
+418,2413,WANA,50009,Iran – ARE,interstate,1971,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,IRN,ARE
+419,2414,WANA,50009,Iran – ARE,interstate,1971,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,IRN,ARE
+420,2415,WANA,50009,Iran – ARE,interstate,1971,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,IRN,ARE
+421,2416,WANA,50009,Iran – ARE,interstate,1971,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,IRN,ARE
+422,2433,WANA,50013,Iran – USA,interstate,1979,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,IRN,USA
+423,2434,WANA,50013,Iran – USA,interstate,1979,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,IRN,USA
+424,2457,WANA,50016,Egypt – Sudan,interstate,1958,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,EGY,SDN
+425,2458,WANA,50016,Egypt – Sudan,interstate,1958,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,EGY,SDN
+426,2459,WANA,50016,Egypt – Sudan,interstate,1958,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,EGY,SDN
+427,2460,WANA,50016,Egypt – Sudan,interstate,1958,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,EGY,SDN
+428,2461,WANA,50016,Egypt – Sudan,interstate,1958,2019,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,EGY,SDN
+429,2462,WANA,50016,Egypt – Sudan,interstate,1958,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,EGY,SDN
+430,2463,WANA,50016,Egypt – Sudan,interstate,1958,2017,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,EGY,SDN
+431,2464,WANA,50016,Egypt – Sudan,interstate,1958,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,EGY,SDN
+432,2473,WANA,50026,Syria – Türkiye,interstate,1946,2023,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,SYR,TUR
+433,2474,WANA,50026,Syria – Türkiye,interstate,1946,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,SYR,TUR
+434,2475,WANA,50026,Syria – Türkiye,interstate,1946,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,SYR,TUR
+435,2476,WANA,50026,Syria – Türkiye,interstate,1946,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,TUR
+436,2477,WANA,50026,Syria – Türkiye,interstate,1946,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,TUR
+437,2478,WANA,50026,Syria – Türkiye,interstate,1946,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,TUR
+438,2479,WANA,50026,Syria – Türkiye,interstate,1946,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,TUR
+439,2480,WANA,50026,Syria – Türkiye,interstate,1946,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,TUR
+440,2481,WANA,50028,Israel – Lebanon,interstate,1948,2023,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,ISR,LBN
+441,2482,WANA,50028,Israel – Lebanon,interstate,1948,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,ISR,LBN
+442,2483,WANA,50028,Israel – Lebanon,interstate,1948,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,ISR,LBN
+443,2484,WANA,50028,Israel – Lebanon,interstate,1948,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,LBN
+444,2485,WANA,50028,Israel – Lebanon,interstate,1948,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,LBN
+445,2486,WANA,50028,Israel – Lebanon,interstate,1948,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,LBN
+446,2487,WANA,50028,Israel – Lebanon,interstate,1948,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,LBN
+447,2488,WANA,50028,Israel – Lebanon,interstate,1948,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,LBN
+448,2505,WANA,50034,Iran – Israel,interstate,1979,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,IRN,ISR
+449,2506,WANA,50034,Iran – Israel,interstate,1979,2022,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,IRN,ISR
+450,2507,WANA,50034,Iran – Israel,interstate,1979,2021,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,IRN,ISR
+451,2508,WANA,50034,Iran – Israel,interstate,1979,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,ISR
+452,2509,WANA,50034,Iran – Israel,interstate,1979,2019,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,ISR
+453,2510,WANA,50034,Iran – Israel,interstate,1979,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,ISR
+454,2511,WANA,50034,Iran – Israel,interstate,1979,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,ISR
+455,2512,WANA,50034,Iran – Israel,interstate,1979,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,ISR
+456,2513,WANA,50038,Algeria – Morocco,interstate,1963,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,DZA,MAR
+457,2514,WANA,50038,Algeria – Morocco,interstate,1963,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,DZA,MAR
+458,2515,WANA,50038,Algeria – Morocco,interstate,1963,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,DZA,MAR
+459,2516,WANA,50038,Algeria – Morocco,interstate,1963,2020,na,na,na,na,na,na,na,na,na,na,0.0,na,DZA,MAR
+460,2517,WANA,50038,Algeria – Morocco,interstate,1963,2019,na,na,na,na,na,na,na,na,na,na,0.0,na,DZA,MAR
+461,2518,WANA,50038,Algeria – Morocco,interstate,1963,2018,na,na,na,na,na,na,na,na,na,na,0.0,na,DZA,MAR
+462,2519,WANA,50038,Algeria – Morocco,interstate,1963,2017,na,na,na,na,na,na,na,na,na,na,0.0,na,DZA,MAR
+463,2520,WANA,50038,Algeria – Morocco,interstate,1963,2016,na,na,na,na,na,na,na,na,na,na,0.0,na,DZA,MAR
+464,2633,WANA,50121,Israel – Palestine ,interstate,1948,2023,5.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,resources;secession;system/ideology;decolonization,ISR,PSE
+465,2634,WANA,50121,Israel – Palestine ,interstate,1948,2022,3.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,resources;secession;system/ideology,ISR,PSE
+466,2665,WANA,50242,Israel – Syria,interstate,1948,2023,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,ISR,SYR
+467,2666,WANA,50242,Israel – Syria,interstate,1948,2022,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,ISR,SYR
+468,2667,WANA,50242,Israel – Syria,interstate,1948,2021,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,ISR,SYR
+469,2668,WANA,50242,Israel – Syria,interstate,1948,2020,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,SYR
+470,2669,WANA,50242,Israel – Syria,interstate,1948,2019,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,SYR
+471,2670,WANA,50242,Israel – Syria,interstate,1948,2018,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,SYR
+472,2671,WANA,50242,Israel – Syria,interstate,1948,2017,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,SYR
+473,2672,WANA,50242,Israel – Syria,interstate,1948,2016,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,ISR,SYR
+474,2673,WANA,50243,Syria – USA,interstate,2003,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,SYR,USA
+475,2674,WANA,50243,Syria – USA,interstate,2003,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,SYR,USA
+476,2675,WANA,50243,Syria – USA,interstate,2003,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,SYR,USA
+477,2676,WANA,50243,Syria – USA,interstate,2003,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SYR,USA
+478,2677,WANA,50243,Syria – USA,interstate,2003,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SYR,USA
+479,2678,WANA,50243,Syria – USA,interstate,2003,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SYR,USA
+480,2679,WANA,50243,Syria – USA,interstate,2003,2017,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SYR,USA
+481,2680,WANA,50243,Syria – USA,interstate,2003,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SYR,USA
+482,2689,WANA,50333,Iran – Saudi Arabia,interstate,1979,2023,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,IRN,SAU
+483,2690,WANA,50333,Iran – Saudi Arabia,interstate,1979,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,IRN,SAU
+484,2691,WANA,50333,Iran – Saudi Arabia,interstate,1979,2021,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,IRN,SAU
+485,2692,WANA,50333,Iran – Saudi Arabia,interstate,1979,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,SAU
+486,2693,WANA,50333,Iran – Saudi Arabia,interstate,1979,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,SAU
+487,2694,WANA,50333,Iran – Saudi Arabia,interstate,1979,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,SAU
+488,2695,WANA,50333,Iran – Saudi Arabia,interstate,1979,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,SAU
+489,2696,WANA,50333,Iran – Saudi Arabia,interstate,1979,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,IRN,SAU
+490,2890,WANA,51164,Afghanistan – Pakistan,interstate,1949,2023,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;other;territory,AFG,PAK
+491,2891,WANA,51164,Afghanistan – Pakistan,interstate,1949,2022,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;other;territory,AFG,PAK
+492,2892,WANA,51164,Afghanistan – Pakistan,interstate,1949,2021,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,AFG,PAK
+493,2893,WANA,51164,Afghanistan – Pakistan,interstate,1949,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,AFG,PAK
+494,2894,WANA,51164,Afghanistan – Pakistan,interstate,1949,2019,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,AFG,PAK
+495,2895,WANA,51164,Afghanistan – Pakistan,interstate,1949,2018,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,AFG,PAK
+496,2896,WANA,51164,Afghanistan – Pakistan,interstate,1949,2017,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,AFG,PAK
+497,2897,WANA,51164,Afghanistan – Pakistan,interstate,1949,2016,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,AFG,PAK
+498,2898,WANA,51165,Afghanistan – Iran,interstate,2021,2023,3.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,other;resources,AFG,IRN
+499,2899,WANA,51165,Afghanistan – Iran,interstate,2021,2022,3.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,other;resources,AFG,IRN
+500,2900,WANA,51165,Afghanistan – Iran,interstate,2021,2021,na,na,na,na,na,na,na,na,na,na,0.0,na,AFG,IRN
+501,2901,WANA,51165,Afghanistan – Iran,interstate,2021,2020,0.0,na,na,na,na,na,na,na,na,na,0.0,na,AFG,IRN
+502,2902,WANA,51165,Afghanistan – Iran,interstate,2021,2019,0.0,na,na,na,na,na,na,na,na,na,0.0,na,AFG,IRN
+503,2903,WANA,51165,Afghanistan – Iran,interstate,2021,2018,0.0,na,na,na,na,na,na,na,na,na,0.0,na,AFG,IRN
+504,2904,WANA,51165,Afghanistan – Iran,interstate,2021,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,AFG,IRN
+505,2905,WANA,51165,Afghanistan – Iran,interstate,2021,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,AFG,IRN
+506,1,Europe,10001,Georgia – Russia,interstate,1992,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,GEO
+507,2,Europe,10001,Georgia – Russia ,interstate,1992,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,GEO
+508,3,Europe,10001,Georgia – Russia,interstate,1992,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,GEO
+509,4,Europe,10001,Georgia – Russia,interstate,1992,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,GEO
+510,5,Europe,10001,Georgia – Russia,interstate,1992,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,GEO
+511,6,Europe,10001,Georgia – Russia,interstate,1992,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,GEO
+512,7,Europe,10001,Georgia – Russia,interstate,1992,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,GEO
+513,8,Europe,10001,Georgia – Russia,interstate,1992,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,GEO
+514,57,Europe,10022,Armenia – Türkiye,interstate,1991,2023,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,international power;other,TUR,ARM
+515,58,Europe,10022,Armenia – Türkiye,interstate,1991,2022,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,international power;other,TUR,ARM
+516,59,Europe,10022,Armenia – Türkiye,interstate,1991,2021,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,international power;other,TUR,ARM
+517,60,Europe,10022,Armenia – Türkiye,interstate,1991,2020,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,TUR,ARM
+518,61,Europe,10022,Armenia – Türkiye,interstate,1991,2019,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,TUR,ARM
+519,62,Europe,10022,Armenia – Türkiye,interstate,1991,2018,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,TUR,ARM
+520,63,Europe,10022,Armenia – Türkiye,interstate,1991,2017,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,TUR,ARM
+521,64,Europe,10022,Armenia – Türkiye,interstate,1991,2016,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,TUR,ARM
+522,65,Europe,10024,Belarus ,interstate,1994,2023,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,national power;system/ideology,NAM,BLR
+523,81,Europe,10034,Norway – Russia ,interstate,2001,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,RUS,NOR
+524,82,Europe,10034,Norway – Russia ,interstate,2001,2022,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,RUS,NOR
+525,83,Europe,10034,Norway – Russia ,interstate,2001,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,RUS,NOR
+526,84,Europe,10034,Norway – Russia ,interstate,2001,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,NOR
+527,85,Europe,10034,Norway – Russia ,interstate,2001,2019,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,NOR
+528,86,Europe,10034,Norway – Russia ,interstate,2001,2018,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,NOR
+529,87,Europe,10034,Norway – Russia ,interstate,2001,2017,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,RUS,NOR
+530,88,Europe,10034,Norway – Russia ,interstate,2001,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,RUS,NOR
+531,97,Europe,10038,Estonia – Russia,interstate,1991,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,RUS,EST
+532,98,Europe,10038,Estonia – Russia,interstate,1991,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,RUS,EST
+533,99,Europe,10038,Estonia – Russia,interstate,1991,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,RUS,EST
+534,100,Europe,10038,Estonia – Russia,interstate,1994,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,EST
+535,101,Europe,10038,Estonia – Russia,interstate,1994,2019,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,EST
+536,102,Europe,10038,Estonia – Russia,interstate,1994,2018,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,EST
+537,103,Europe,10038,Estonia – Russia,interstate,1994,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,EST
+538,104,Europe,10038,Estonia – Russia,interstate,1994,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,EST
+539,137,Europe,10073,"EU, USA – Russia",interstate,2007,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,RUS,REU
+540,137,Europe,10073,"EU, USA – Russia",interstate,2007,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,RUS,USA
+541,138,Europe,10073,"EU, USA, – Russia",interstate,2007,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,RUS,REU
+542,138,Europe,10073,"EU, USA, – Russia",interstate,2007,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,RUS,USA
+543,138,Europe,10073,"EU, USA, – Russia",interstate,2007,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,RUS,GBR
+544,139,Europe,10073,"EU, USA – Russia",interstate,2007,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,RUS,REU
+545,139,Europe,10073,"EU, USA – Russia",interstate,2007,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,RUS,USA
+546,140,Europe,10073,"EU, USA – Russia",interstate,2007,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,REU
+547,140,Europe,10073,"EU, USA – Russia",interstate,2007,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,USA
+548,141,Europe,10073,"EU, USA – Russia",interstate,2007,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,REU
+549,141,Europe,10073,"EU, USA – Russia",interstate,2007,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,USA
+550,142,Europe,10073,"EU, USA – Russia",interstate,2007,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,REU
+551,142,Europe,10073,"EU, USA – Russia",interstate,2007,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,USA
+552,143,Europe,10073,"EU, USA – Russia",interstate,2007,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,REU
+553,143,Europe,10073,"EU, USA – Russia",interstate,2007,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,USA
+554,144,Europe,10073,"EU, USA – Russia",interstate,2007,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,REU
+555,144,Europe,10073,"EU, USA – Russia",interstate,2007,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,RUS,USA
+556,161,Europe,10083,Spain – United Kingdom ,interstate,1954,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,ESP
+557,162,Europe,10083,Spain – United Kingdom ,interstate,1954,2022,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,ESP
+558,163,Europe,10083,Spain – United Kingdom ,interstate,1954,2021,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,ESP
+559,164,Europe,10083,Spain – United Kingdom ,interstate,1954,2020,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,ESP
+560,165,Europe,10083,Spain – United Kingdom ,interstate,1954,2019,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,ESP
+561,166,Europe,10083,Spain – United Kingdom ,interstate,1954,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,ESP
+562,167,Europe,10083,Spain – United Kingdom ,interstate,1954,2017,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,ESP
+563,168,Europe,10083,Spain – United Kingdom ,interstate,1954,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,ESP
+564,185,Europe,10103,Croatia – Slovenia ,interstate,1991,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SVN,HRV
+565,186,Europe,10103,Croatia – Slovenia ,interstate,1991,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SVN,HRV
+566,187,Europe,10103,Croatia – Slovenia ,interstate,1991,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SVN,HRV
+567,188,Europe,10103,Croatia – Slovenia ,interstate,1991,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SVN,HRV
+568,189,Europe,10103,Croatia – Slovenia ,interstate,1991,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SVN,HRV
+569,190,Europe,10103,Croatia – Slovenia ,interstate,1991,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SVN,HRV
+570,191,Europe,10103,Croatia – Slovenia ,interstate,1991,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SVN,HRV
+571,192,Europe,10103,Croatia – Slovenia ,interstate,1991,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SVN,HRV
+572,209,Europe,10131,Kosovo – Serbia,interstate,1989,2023,3.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+573,210,Europe,10131,Kosovo – Serbia,interstate,1989,2022,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+574,211,Europe,10131,Kosovo – Serbia,interstate,1989,2021,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+575,212,Europe,10131,Kosovo – Serbia,interstate,1989,2020,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+576,213,Europe,10131,Kosovo – Serbia,interstate,1989,2019,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+577,214,Europe,10131,Kosovo – Serbia,interstate,1989,2018,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+578,215,Europe,10131,Kosovo – Serbia,interstate,1989,2017,2.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+579,216,Europe,10131,Kosovo – Serbia,interstate,1989,2016,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,secession,SRB,SRB
+580,241,Europe,10183,Latvia – Russia,interstate,1991,2023,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,LVA
+581,242,Europe,10183,Latvia – Russia,interstate,1991,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,LVA
+582,243,Europe,10183,Latvia – Russia,interstate,1994,2021,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RUS,LVA
+583,244,Europe,10183,Latvia – Russia,interstate,1994,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RUS,LVA
+584,245,Europe,10183,Latvia – Russia,interstate,1994,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RUS,LVA
+585,246,Europe,10183,Latvia – Russia,interstate,1994,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RUS,LVA
+586,247,Europe,10183,Latvia – Russia,interstate,1994,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RUS,LVA
+587,248,Europe,10183,Latvia – Russia,interstate,1994,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RUS,LVA
+588,257,Europe,10192,Armenia – Azerbaijan,interstate,1987,2023,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,AZE,ARM
+589,258,Europe,10192,Armenia – Azerbaijan,interstate,1987,2022,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,AZE,ARM
+590,259,Europe,10192,Armenia – Azerbaijan,interstate,1987,2021,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,AZE,ARM
+591,260,Europe,10192,Armenia – Azerbaijan,interstate,1987,2020,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,AZE,ARM
+592,261,Europe,10192,Armenia – Azerbaijan,interstate,1987,2019,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,AZE,ARM
+593,262,Europe,10192,Armenia – Azerbaijan,interstate,1987,2018,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,AZE,ARM
+594,263,Europe,10192,Armenia – Azerbaijan,interstate,1987,2017,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,AZE,ARM
+595,264,Europe,10192,Armenia – Azerbaijan,interstate,1987,2016,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,AZE,ARM
+596,273,Europe,10202,Greece – Türkiye ,interstate,1973,2023,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other;territory,TUR,GRC
+597,274,Europe,10202,Greece – Türkiye ,interstate,1973,2022,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,TUR,GRC
+598,275,Europe,10202,Greece – Türkiye ,interstate,1973,2021,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,TUR,GRC
+599,276,Europe,10202,Greece – Türkiye,interstate,1973,2020,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,TUR,GRC
+600,277,Europe,10202,Greece – Türkiye,interstate,1973,2019,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other,TUR,GRC
+601,278,Europe,10202,Greece – Türkiye,interstate,1973,2018,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other,TUR,GRC
+602,279,Europe,10202,Greece – Türkiye,interstate,1973,2017,-99.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other,TUR,GRC
+603,280,Europe,10202,Greece – Türkiye,interstate,1973,2016,-99.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,other,TUR,GRC
+604,297,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,TUR,CYP
+605,297,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,LBY,CYP
+606,297,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,TUR,GRC
+607,297,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,LBY,GRC
+608,298,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,TUR,CYP
+609,298,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,LBY,CYP
+610,298,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,TUR,GRC
+611,298,Europe,10212,"Cyprus, Greece – Türkiye, Libya ",interstate,2002,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,LBY,GRC
+612,299,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,TUR,CYP
+613,299,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,international power;resources;system/ideology,TUR,GRC
+614,300,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,iternational power,TUR,CYP
+615,300,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,iternational power,TUR,GRC
+616,301,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2019,0.0,na,na,na,na,na,na,na,na,na,0.0,na,TUR,CYP
+617,301,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2019,0.0,na,na,na,na,na,na,na,na,na,0.0,na,TUR,GRC
+618,302,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2018,0.0,na,na,na,na,na,na,na,na,na,0.0,na,TUR,CYP
+619,302,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2018,0.0,na,na,na,na,na,na,na,na,na,0.0,na,TUR,GRC
+620,303,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,TUR,CYP
+621,303,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,TUR,GRC
+622,304,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,TUR,CYP
+623,304,Europe,10212,"Cyprus, Greece – Türkiye ",interstate,2020,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,TUR,GRC
+624,305,Europe,10231,Russia – Ukraine,interstate,2003,2023,5.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,international power;resources;system/ideology;territory,UKR,RUS
+625,306,Europe,10231,Russia – Ukraine,interstate,2003,2022,5.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,international power;resources;system/ideology;territory,UKR,RUS
+626,307,Europe,10231,Russia – Ukraine,interstate,2003,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,UKR,RUS
+627,308,Europe,10231,Russia – Ukraine,interstate,2003,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,UKR,RUS
+628,309,Europe,10231,Russia – Ukraine,interstate,2003,2019,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,UKR,RUS
+629,310,Europe,10231,Russia – Ukraine,interstate,2003,2018,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,UKR,RUS
+630,311,Europe,10231,Russia – Ukraine,interstate,2003,2017,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,UKR,RUS
+631,312,Europe,10231,Russia – Ukraine,interstate,2003,2016,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,UKR,RUS
+632,313,Europe,11030,France – United Kingdom ,interstate,2021,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,GBR,FRA
+633,314,Europe,11030,France – United Kingdom ,interstate,2021,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,GBR,FRA
+634,315,Europe,11030,France – United Kingdom ,interstate,2021,2021,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,GBR,FRA
+635,316,Europe,11030,France – United Kingdom ,interstate,2021,2020,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GBR,FRA
+636,317,Europe,11030,France – United Kingdom ,interstate,2021,2019,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GBR,FRA
+637,318,Europe,11030,France – United Kingdom ,interstate,2021,2018,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GBR,FRA
+638,319,Europe,11030,France – United Kingdom ,interstate,2021,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GBR,FRA
+639,320,Europe,11030,France – United Kingdom ,interstate,2021,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,GBR,FRA
+640,449,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,BDI
+641,450,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,BDI
+642,451,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2021,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,BDI
+643,452,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RWA,BDI
+644,453,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RWA,BDI
+645,454,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RWA,BDI
+646,455,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RWA,BDI
+647,456,sub-Saharan Africa,20025,Burundi – Rwanda,interstate,2015,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,RWA,BDI
+648,633,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,COG
+649,634,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,COG
+650,635,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2021,na,na,na,na,na,na,na,na,na,na,0.0,na,RWA,COG
+651,636,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2020,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,COG
+652,637,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,COG
+653,638,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,COG
+654,639,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,RWA,COG
+655,640,sub-Saharan Africa,20180,congo – Rwanda,interstate,1998,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,RWA,COG
+656,841,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SDN,SSD
+657,842,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SDN,SSD
+658,843,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SDN,SSD
+659,844,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SDN,SSD
+660,845,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2019,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SDN,SSD
+661,846,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2018,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SDN,SSD
+662,847,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2017,3.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SDN,SSD
+663,848,sub-Saharan Africa,20906,South Sudan – Sudan,interstate,2011,2016,3.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SDN,SSD
+664,897,sub-Saharan Africa,20951,South Sudan ,interstate,2011,2023,5.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,resources;subnational predominance,NAM,SSD
+665,969,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,ETH,EGY
+666,969,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,SDN,EGY
+667,970,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,ETH,EGY
+668,970,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,SDN,EGY
+669,971,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2021,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,ETH,EGY
+670,971,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2021,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,SDN,EGY
+671,972,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2020,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,ETH,EGY
+672,972,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2020,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,SDN,EGY
+673,973,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2019,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,ETH,EGY
+674,973,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2019,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,SDN,EGY
+675,974,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2018,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,ETH,EGY
+676,974,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2018,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,SDN,EGY
+677,975,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2017,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,ETH,EGY
+678,975,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2017,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,SDN,EGY
+679,976,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,ETH,EGY
+680,976,sub-Saharan Africa,21200,"Egypt – Ethiopia, Sudan ",interstate,2011,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,resources,SDN,EGY
+681,993,sub-Saharan Africa,21210,Sudan ,interstate,2011,2023,5.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,national power,NAM,SDN
+682,1001,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SOM,KEN
+683,1002,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SOM,KEN
+684,1003,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SOM,KEN
+685,1004,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2020,na,na,na,na,na,na,na,na,na,na,0.0,na,SOM,KEN
+686,1005,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2019,na,na,na,na,na,na,na,na,na,na,0.0,na,SOM,KEN
+687,1006,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2018,na,na,na,na,na,na,na,na,na,na,0.0,na,SOM,KEN
+688,1007,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2017,na,na,na,na,na,na,na,na,na,na,0.0,na,SOM,KEN
+689,1008,sub-Saharan Africa,21221,Kenya – Somalia,interstate,2015,2016,na,na,na,na,na,na,na,na,na,na,0.0,na,SOM,KEN
+690,1017,sub-Saharan Africa,21310,Eritrea ,interstate,1999,2023,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,autonomy,NAM,ERI
+691,1025,sub-Saharan Africa,21312,Djibouti ,interstate,2011,2023,1.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,national power;system/ideology,NAM,DJI
+692,1041,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2023,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,UGA,RWA
+693,1042,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,UGA,RWA
+694,1043,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2021,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,UGA,RWA
+695,1044,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,UGA,RWA
+696,1045,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,UGA,RWA
+697,1046,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2018,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,iternational power,UGA,RWA
+698,1047,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,UGA,RWA
+699,1048,sub-Saharan Africa,23576,Rwanda – Uganda,interstate,2018,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,UGA,RWA
+700,1049,sub-Saharan Africa,23678,Ethiopia ,interstate,2017,2023,3.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,resources;subnational predominance,NAM,ETH
+701,1065,sub-Saharan Africa,25002,South Sudan ,interstate,2011,2023,3.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,national power;system/ideology,NAM,SSD
+702,1185,the Americas,30053,Belize – Guatemala,interstate,1981,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GTM,BLZ
+703,1186,the Americas,30053,Belize – Guatemala,interstate,1981,2022,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GTM,BLZ
+704,1187,the Americas,30053,Belize – Guatemala,interstate,1981,2021,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GTM,BLZ
+705,1188,the Americas,30053,Belize – Guatemala,interstate,1981,2020,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GTM,BLZ
+706,1189,the Americas,30053,Belize – Guatemala,interstate,1981,2019,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GTM,BLZ
+707,1190,the Americas,30053,Belize – Guatemala,interstate,1981,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GTM,BLZ
+708,1191,the Americas,30053,Belize – Guatemala,interstate,1981,2017,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GTM,BLZ
+709,1192,the Americas,30053,Belize – Guatemala,interstate,1981,2016,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GTM,BLZ
+710,1201,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,GBR,ARG
+711,1202,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,GBR,ARG
+712,1203,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,GBR,ARG
+713,1204,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,GBR,ARG
+714,1205,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2019,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,GBR,ARG
+715,1206,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2018,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,GBR,ARG
+716,1207,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2017,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,GBR,ARG
+717,1208,the Americas,30062,Argentina – United Kingdom ,interstate,1833,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,GBR,ARG
+718,1225,the Americas,30071,Cuba – USA ,interstate,1960,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,CUB
+719,1226,the Americas,30071,Cuba – USA ,interstate,1960,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,CUB
+720,1227,the Americas,30071,Cuba – USA ,interstate,1960,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,CUB
+721,1228,the Americas,30071,Cuba – USA ,interstate,1960,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CUB
+722,1229,the Americas,30071,Cuba – USA ,interstate,1960,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CUB
+723,1230,the Americas,30071,Cuba – USA ,interstate,1960,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CUB
+724,1231,the Americas,30071,Cuba – USA ,interstate,1960,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CUB
+725,1232,the Americas,30071,Cuba – USA ,interstate,1960,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CUB
+726,1297,the Americas,30233,"Mexico, USA ",interstate,2005,2023,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,NAM,MEX
+727,1297,the Americas,30233,"Mexico, USA ",interstate,2005,2023,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,NAM,USA
+728,1299,the Americas,30233,Mexico – USA ,interstate,2005,2021,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,USA,MEX
+729,1300,the Americas,30233,Mexico – USA ,interstate,2005,2020,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,USA,MEX
+730,1301,the Americas,30233,Mexico – USA ,interstate,2005,2019,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,USA,MEX
+731,1302,the Americas,30233,Mexico – USA ,interstate,2005,2018,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,USA,MEX
+732,1303,the Americas,30233,Mexico – USA ,interstate,2005,2017,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,USA,MEX
+733,1304,the Americas,30233,Mexico – USA ,interstate,2005,2016,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,USA,MEX
+734,1313,the Americas,30235,USA – Venezuela,interstate,2001,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,VEN,USA
+735,1314,the Americas,30235,USA – Venezuela,interstate,2001,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,VEN,USA
+736,1315,the Americas,30235,USA – Venezuela,interstate,2001,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,VEN,USA
+737,1316,the Americas,30235,USA – Venezuela,interstate,2001,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,VEN,USA
+738,1317,the Americas,30235,USA – Venezuela,interstate,2001,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,VEN,USA
+739,1318,the Americas,30235,USA – Venezuela,interstate,2001,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,VEN,USA
+740,1319,the Americas,30235,USA – Venezuela,interstate,2001,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,VEN,USA
+741,1320,the Americas,30235,USA – Venezuela,interstate,2001,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,VEN,USA
+742,1321,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,NIC,COL
+743,1322,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,NIC,COL
+744,1323,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2021,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,NIC,COL
+745,1324,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,NIC,COL
+746,1325,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2019,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,NIC,COL
+747,1326,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2018,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,NIC,COL
+748,1327,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2017,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,NIC,COL
+749,1328,the Americas,30236,Colombia – Nicaragua ,interstate,1825,2016,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,NIC,COL
+750,1369,the Americas,30265,Chile – United Kingdom ,interstate,2007,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,CHL
+751,1370,the Americas,30265,Chile – United Kingdom ,interstate,2007,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,CHL
+752,1371,the Americas,30265,Chile – United Kingdom ,interstate,2007,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,CHL
+753,1372,the Americas,30265,Chile – United Kingdom ,interstate,2007,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,CHL
+754,1373,the Americas,30265,Chile – United Kingdom ,interstate,2007,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,CHL
+755,1374,the Americas,30265,Chile – United Kingdom ,interstate,2007,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,CHL
+756,1375,the Americas,30265,Chile – United Kingdom ,interstate,2007,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,CHL
+757,1376,the Americas,30265,Chile – United Kingdom ,interstate,2007,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,GBR,CHL
+758,1425,the Americas,31009,Cuba – USA ,interstate,1959,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,USA,CUB
+759,1426,the Americas,31009,Cuba – USA ,interstate,1959,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,USA,CUB
+760,1427,the Americas,31009,Cuba – USA ,interstate,1959,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,USA,CUB
+761,1428,the Americas,31009,Cuba – USA ,interstate,1959,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,USA,CUB
+762,1429,the Americas,31009,Cuba – USA ,interstate,1959,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,USA,CUB
+763,1430,the Americas,31009,Cuba – USA ,interstate,1959,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,USA,CUB
+764,1431,the Americas,31009,Cuba – USA ,interstate,1959,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,USA,CUB
+765,1432,the Americas,31009,Cuba – USA ,interstate,1959,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,USA,CUB
+766,1433,the Americas,31055,Bolivia – Chile ,interstate,1883,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,CHL,BOL
+767,1434,the Americas,31055,Bolivia – Chile ,interstate,1883,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,CHL,BOL
+768,1435,the Americas,31055,Bolivia – Chile ,interstate,1883,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,CHL,BOL
+769,1436,the Americas,31055,Bolivia – Chile ,interstate,1883,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,CHL,BOL
+770,1437,the Americas,31055,Bolivia – Chile ,interstate,1883,2019,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,CHL,BOL
+771,1438,the Americas,31055,Bolivia – Chile ,interstate,1883,2018,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,CHL,BOL
+772,1439,the Americas,31055,Bolivia – Chile ,interstate,1883,2017,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,CHL,BOL
+773,1440,the Americas,31055,Bolivia – Chile ,interstate,1883,2016,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,CHL,BOL
+774,1449,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2023,2.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,other;resources,HTI,DOM
+775,1450,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2022,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,HTI,DOM
+776,1451,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2021,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,HTI,DOM
+777,1452,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2020,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,HTI,DOM
+778,1453,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2019,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,HTI,DOM
+779,1454,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2018,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,HTI,DOM
+780,1455,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2017,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,HTI,DOM
+781,1456,the Americas,32011,Dominican Republic – Haiti,interstate,2009,2016,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,HTI,DOM
+782,1521,the Americas,32023,Honduras – El Salvador ,interstate,2013,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SLV,HND
+783,1522,the Americas,32023,Honduras – El Salvador ,interstate,2013,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SLV,HND
+784,1523,the Americas,32023,Honduras – El Salvador ,interstate,2013,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SLV,HND
+785,1524,the Americas,32023,Honduras – El Salvador ,interstate,2013,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SLV,HND
+786,1525,the Americas,32023,Honduras – El Salvador ,interstate,2013,2019,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SLV,HND
+787,1526,the Americas,32023,Honduras – El Salvador ,interstate,2013,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SLV,HND
+788,1527,the Americas,32023,Honduras – El Salvador ,interstate,2013,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SLV,HND
+789,1528,the Americas,32023,Honduras – El Salvador ,interstate,2013,2016,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SLV,HND
+790,1577,the Americas,33001,Colombia – Venezuela ,interstate,2015,2023,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,VEN,COL
+791,1578,the Americas,33001,Colombia – Venezuela ,interstate,2015,2022,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,VEN,COL
+792,1579,the Americas,33001,Colombia – Venezuela ,interstate,2015,2021,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,VEN,COL
+793,1580,the Americas,33001,Colombia – Venezuela ,interstate,2015,2020,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,VEN,COL
+794,1581,the Americas,33001,Colombia – Venezuela ,interstate,2015,2019,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,VEN,COL
+795,1582,the Americas,33001,Colombia – Venezuela ,interstate,2015,2018,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,VEN,COL
+796,1583,the Americas,33001,Colombia – Venezuela ,interstate,2015,2017,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,VEN,COL
+797,1584,the Americas,33001,Colombia – Venezuela ,interstate,2015,2016,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,other,VEN,COL
+798,1585,the Americas,33002,Guyana – Venezuela,interstate,2015,2023,2.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,VEN,GUY
+799,1586,the Americas,33002,Guyana – Venezuela,interstate,2015,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,VEN,GUY
+800,1587,the Americas,33002,Guyana – Venezuela,interstate,2015,2021,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,VEN,GUY
+801,1588,the Americas,33002,Guyana – Venezuela,interstate,2015,2020,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,VEN,GUY
+802,1589,the Americas,33002,Guyana – Venezuela,interstate,2015,2019,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,VEN,GUY
+803,1590,the Americas,33002,Guyana – Venezuela,interstate,2015,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,VEN,GUY
+804,1591,the Americas,33002,Guyana – Venezuela,interstate,2015,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,VEN,GUY
+805,1592,the Americas,33002,Guyana – Venezuela,interstate,2015,2016,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,VEN,GUY
+806,1617,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,international power;system/ideology;territory,KOR,PRK
+807,1618,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,international power;system/ideology;territory,KOR,PRK
+808,1619,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,international power;system/ideology;territory,KOR,PRK
+809,1620,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,KOR,PRK
+810,1621,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,KOR,PRK
+811,1622,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,KOR,PRK
+812,1623,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,KOR,PRK
+813,1624,Asia and Oceania,40004,North Korea – South Korea,interstate,1948,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,iternational power,KOR,PRK
+814,1633,Asia and Oceania,40006,Japan – Russia,interstate,1945,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,RUS,JPN
+815,1634,Asia and Oceania,40006,Japan – Russia,interstate,1945,2022,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,RUS,JPN
+816,1635,Asia and Oceania,40006,Japan – Russia,interstate,1945,2021,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,RUS,JPN
+817,1636,Asia and Oceania,40006,Japan – Russia,interstate,1945,2020,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,JPN
+818,1637,Asia and Oceania,40006,Japan – Russia,interstate,1945,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,JPN
+819,1638,Asia and Oceania,40006,Japan – Russia,interstate,1945,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,JPN
+820,1639,Asia and Oceania,40006,Japan – Russia,interstate,1945,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,JPN
+821,1640,Asia and Oceania,40006,Japan – Russia,interstate,1945,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,RUS,JPN
+822,1641,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2023,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,KOR,JPN
+823,1642,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2022,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,KOR,JPN
+824,1643,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2021,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,KOR,JPN
+825,1644,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2020,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,KOR,JPN
+826,1645,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2019,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,KOR,JPN
+827,1646,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2018,2.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,KOR,JPN
+828,1647,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2017,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,KOR,JPN
+829,1648,Asia and Oceania,40007,Japan – South Korea,interstate,1951,2016,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,KOR,JPN
+830,1649,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2023,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,JPN
+831,1649,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2023,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,KOR
+832,1649,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2023,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,USA
+833,1650,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2022,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,JPN
+834,1650,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2022,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,KOR
+835,1650,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1993,2022,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,USA
+836,1651,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2021,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,JPN
+837,1651,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2021,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,KOR
+838,1651,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2021,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;other;system/ideology,PRK,USA
+839,1652,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2020,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,JPN
+840,1652,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2020,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,KOR
+841,1652,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2020,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,USA
+842,1653,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2019,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,JPN
+843,1653,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2019,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,KOR
+844,1653,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2019,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,USA
+845,1654,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2018,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,JPN
+846,1654,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2018,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,KOR
+847,1654,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2018,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,USA
+848,1655,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2017,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,JPN
+849,1655,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2017,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,KOR
+850,1655,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2017,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,USA
+851,1656,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2016,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,JPN
+852,1656,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2016,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,KOR
+853,1656,Asia and Oceania,40008,"Japan, South Korea, USA – North Korea",interstate,1990,2016,2.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,PRK,USA
+854,1665,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2023,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SGP,MYS
+855,1666,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SGP,MYS
+856,1667,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SGP,MYS
+857,1668,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2020,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SGP,MYS
+858,1669,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SGP,MYS
+859,1670,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2018,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SGP,MYS
+860,1671,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SGP,MYS
+861,1672,Asia and Oceania,40012,Malaysia – Singapore,interstate,1963,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SGP,MYS
+862,1697,Asia and Oceania,40029,China – USA,interstate,1949,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,CHN
+863,1698,Asia and Oceania,40029,China – USA,interstate,1949,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,CHN
+864,1699,Asia and Oceania,40029,China – USA,interstate,1949,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,CHN
+865,1700,Asia and Oceania,40029,China – USA,interstate,1949,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CHN
+866,1701,Asia and Oceania,40029,China – USA,interstate,1949,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CHN
+867,1702,Asia and Oceania,40029,China – USA,interstate,1949,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CHN
+868,1703,Asia and Oceania,40029,China – USA,interstate,1949,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CHN
+869,1704,Asia and Oceania,40029,China – USA,interstate,1949,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,CHN
+870,1737,Asia and Oceania,40035,India – Pakistan,interstate,1947,2023,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,PAK,IND
+871,1738,Asia and Oceania,40035,India – Pakistan,interstate,1947,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,PAK,IND
+872,1739,Asia and Oceania,40035,India – Pakistan,interstate,1947,2021,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,PAK,IND
+873,1740,Asia and Oceania,40035,India – Pakistan,interstate,1947,2020,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,IND
+874,1741,Asia and Oceania,40035,India – Pakistan,interstate,1947,2019,4.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,IND
+875,1742,Asia and Oceania,40035,India – Pakistan,interstate,1947,2018,4.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,IND
+876,1743,Asia and Oceania,40035,India – Pakistan,interstate,1947,2017,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,IND
+877,1744,Asia and Oceania,40035,India – Pakistan,interstate,1947,2016,4.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,IND
+878,1849,Asia and Oceania,40075,China – India,interstate,1954,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,IND,CHN
+879,1850,Asia and Oceania,40075,China – India,interstate,1954,2022,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,IND,CHN
+880,1851,Asia and Oceania,40075,China – India,interstate,1954,2021,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,IND,CHN
+881,1852,Asia and Oceania,40075,China – India,interstate,1954,2020,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,CHN
+882,1853,Asia and Oceania,40075,China – India,interstate,1954,2019,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,CHN
+883,1854,Asia and Oceania,40075,China – India,interstate,1954,2018,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,CHN
+884,1855,Asia and Oceania,40075,China – India,interstate,1954,2017,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,CHN
+885,1856,Asia and Oceania,40075,China – India,interstate,1954,2016,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,IND,CHN
+886,1865,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,VNM,CHN
+887,1866,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,VNM,CHN
+888,1867,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,VNM,CHN
+889,1868,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2020,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,VNM,CHN
+890,1869,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2019,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,VNM,CHN
+891,1870,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2018,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,VNM,CHN
+892,1871,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2017,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,VNM,CHN
+893,1872,Asia and Oceania,40091,China – Vietnam ,interstate,1951,2016,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,VNM,CHN
+894,1873,Asia and Oceania,40098,China – Japan ,interstate,1971,2023,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,JPN,CHN
+895,1874,Asia and Oceania,40098,China – Japan ,interstate,1971,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,JPN,CHN
+896,1875,Asia and Oceania,40098,China – Japan ,interstate,1971,2021,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,JPN,CHN
+897,1876,Asia and Oceania,40098,China – Japan ,interstate,1971,2020,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,CHN
+898,1877,Asia and Oceania,40098,China – Japan ,interstate,1971,2019,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,CHN
+899,1878,Asia and Oceania,40098,China – Japan ,interstate,1971,2018,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,CHN
+900,1879,Asia and Oceania,40098,China – Japan ,interstate,1971,2017,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,CHN
+901,1880,Asia and Oceania,40098,China – Japan ,interstate,1971,2016,2.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,JPN,CHN
+902,1889,Asia and Oceania,40103,China – South Korea,interstate,2003,2023,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;other;resources;territory,KOR,CHN
+903,1890,Asia and Oceania,40103,China – South Korea,interstate,2003,2022,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;other;resources;territory,KOR,CHN
+904,1891,Asia and Oceania,40103,China – South Korea,interstate,2003,2021,1.0,0.0,1.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;other;resources;territory,KOR,CHN
+905,1892,Asia and Oceania,40103,China – South Korea,interstate,2003,2020,na,na,na,na,na,na,na,na,na,na,0.0,na,KOR,CHN
+906,1893,Asia and Oceania,40103,China – South Korea,interstate,2003,2019,na,na,na,na,na,na,na,na,na,na,0.0,na,KOR,CHN
+907,1894,Asia and Oceania,40103,China – South Korea,interstate,2003,2018,na,na,na,na,na,na,na,na,na,na,0.0,na,KOR,CHN
+908,1895,Asia and Oceania,40103,China – South Korea,interstate,2003,2017,na,na,na,na,na,na,na,na,na,na,0.0,na,KOR,CHN
+909,1896,Asia and Oceania,40103,China – South Korea,interstate,2003,2016,na,na,na,na,na,na,na,na,na,na,0.0,na,KOR,CHN
+910,2025,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2023,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,TLS,IDN
+911,2026,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2022,-99.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other;territory,TLS,IDN
+912,2027,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2021,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other;territory,TLS,IDN
+913,2028,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2020,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,TLS,IDN
+914,2029,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2019,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,TLS,IDN
+915,2030,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2018,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,TLS,IDN
+916,2031,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2017,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,TLS,IDN
+917,2032,Asia and Oceania,40251,Indonesia – Timor–Leste,interstate,2002,2016,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,na,other,TLS,IDN
+918,2337,Asia and Oceania,42035,Kyrgyzstan – Uzbekistan – Tajikistan ,interstate,2000,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,UZB,KGZ
+919,2338,Asia and Oceania,42035,Kyrgyzstan – Uzbekistan – Tajikistan ,interstate,2000,2022,4.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,UZB,KGZ
+920,2409,WANA,50009,Iran – ARE,interstate,1971,2023,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARE,IRN
+921,2410,WANA,50009,Iran – ARE,interstate,1971,2022,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARE,IRN
+922,2411,WANA,50009,Iran – ARE,interstate,1971,2021,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARE,IRN
+923,2412,WANA,50009,Iran – ARE,interstate,1971,2020,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARE,IRN
+924,2413,WANA,50009,Iran – ARE,interstate,1971,2019,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARE,IRN
+925,2414,WANA,50009,Iran – ARE,interstate,1971,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARE,IRN
+926,2415,WANA,50009,Iran – ARE,interstate,1971,2017,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARE,IRN
+927,2416,WANA,50009,Iran – ARE,interstate,1971,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,ARE,IRN
+928,2433,WANA,50013,Iran – USA,interstate,1979,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,IRN
+929,2434,WANA,50013,Iran – USA,interstate,1979,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,IRN
+930,2457,WANA,50016,Egypt – Sudan,interstate,1958,2023,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SDN,EGY
+931,2458,WANA,50016,Egypt – Sudan,interstate,1958,2022,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SDN,EGY
+932,2459,WANA,50016,Egypt – Sudan,interstate,1958,2021,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources;territory,SDN,EGY
+933,2460,WANA,50016,Egypt – Sudan,interstate,1958,2020,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SDN,EGY
+934,2461,WANA,50016,Egypt – Sudan,interstate,1958,2019,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,resources,SDN,EGY
+935,2462,WANA,50016,Egypt – Sudan,interstate,1958,2018,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SDN,EGY
+936,2463,WANA,50016,Egypt – Sudan,interstate,1958,2017,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SDN,EGY
+937,2464,WANA,50016,Egypt – Sudan,interstate,1958,2016,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,territory,SDN,EGY
+938,2473,WANA,50026,Syria – Türkiye,interstate,1946,2023,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,TUR,SYR
+939,2474,WANA,50026,Syria – Türkiye,interstate,1946,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,TUR,SYR
+940,2475,WANA,50026,Syria – Türkiye,interstate,1946,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,TUR,SYR
+941,2476,WANA,50026,Syria – Türkiye,interstate,1946,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,TUR,SYR
+942,2477,WANA,50026,Syria – Türkiye,interstate,1946,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,TUR,SYR
+943,2478,WANA,50026,Syria – Türkiye,interstate,1946,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,TUR,SYR
+944,2479,WANA,50026,Syria – Türkiye,interstate,1946,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,TUR,SYR
+945,2480,WANA,50026,Syria – Türkiye,interstate,1946,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,TUR,SYR
+946,2481,WANA,50028,Israel – Lebanon,interstate,1948,2023,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,LBN,ISR
+947,2482,WANA,50028,Israel – Lebanon,interstate,1948,2022,2.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,LBN,ISR
+948,2483,WANA,50028,Israel – Lebanon,interstate,1948,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,LBN,ISR
+949,2484,WANA,50028,Israel – Lebanon,interstate,1948,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,LBN,ISR
+950,2485,WANA,50028,Israel – Lebanon,interstate,1948,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,LBN,ISR
+951,2486,WANA,50028,Israel – Lebanon,interstate,1948,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,LBN,ISR
+952,2487,WANA,50028,Israel – Lebanon,interstate,1948,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,LBN,ISR
+953,2488,WANA,50028,Israel – Lebanon,interstate,1948,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,LBN,ISR
+954,2505,WANA,50034,Iran – Israel,interstate,1979,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,ISR,IRN
+955,2506,WANA,50034,Iran – Israel,interstate,1979,2022,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,ISR,IRN
+956,2507,WANA,50034,Iran – Israel,interstate,1979,2021,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,ISR,IRN
+957,2508,WANA,50034,Iran – Israel,interstate,1979,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,ISR,IRN
+958,2509,WANA,50034,Iran – Israel,interstate,1979,2019,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,ISR,IRN
+959,2510,WANA,50034,Iran – Israel,interstate,1979,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,ISR,IRN
+960,2511,WANA,50034,Iran – Israel,interstate,1979,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,ISR,IRN
+961,2512,WANA,50034,Iran – Israel,interstate,1979,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,ISR,IRN
+962,2513,WANA,50038,Algeria – Morocco,interstate,1963,2023,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,MAR,DZA
+963,2514,WANA,50038,Algeria – Morocco,interstate,1963,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,MAR,DZA
+964,2515,WANA,50038,Algeria – Morocco,interstate,1963,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,international power,MAR,DZA
+965,2516,WANA,50038,Algeria – Morocco,interstate,1963,2020,na,na,na,na,na,na,na,na,na,na,0.0,na,MAR,DZA
+966,2517,WANA,50038,Algeria – Morocco,interstate,1963,2019,na,na,na,na,na,na,na,na,na,na,0.0,na,MAR,DZA
+967,2518,WANA,50038,Algeria – Morocco,interstate,1963,2018,na,na,na,na,na,na,na,na,na,na,0.0,na,MAR,DZA
+968,2519,WANA,50038,Algeria – Morocco,interstate,1963,2017,na,na,na,na,na,na,na,na,na,na,0.0,na,MAR,DZA
+969,2520,WANA,50038,Algeria – Morocco,interstate,1963,2016,na,na,na,na,na,na,na,na,na,na,0.0,na,MAR,DZA
+970,2633,WANA,50121,Israel – Palestine ,interstate,1948,2023,5.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,1.0,resources;secession;system/ideology;decolonization,PSE,ISR
+971,2634,WANA,50121,Israel – Palestine ,interstate,1948,2022,3.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,resources;secession;system/ideology,PSE,ISR
+972,2665,WANA,50242,Israel – Syria,interstate,1948,2023,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,SYR,ISR
+973,2666,WANA,50242,Israel – Syria,interstate,1948,2022,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,SYR,ISR
+974,2667,WANA,50242,Israel – Syria,interstate,1948,2021,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,international power;resources;territory,SYR,ISR
+975,2668,WANA,50242,Israel – Syria,interstate,1948,2020,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,ISR
+976,2669,WANA,50242,Israel – Syria,interstate,1948,2019,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,ISR
+977,2670,WANA,50242,Israel – Syria,interstate,1948,2018,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,ISR
+978,2671,WANA,50242,Israel – Syria,interstate,1948,2017,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,ISR
+979,2672,WANA,50242,Israel – Syria,interstate,1948,2016,3.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iternational power,SYR,ISR
+980,2673,WANA,50243,Syria – USA,interstate,2003,2023,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,SYR
+981,2674,WANA,50243,Syria – USA,interstate,2003,2022,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,SYR
+982,2675,WANA,50243,Syria – USA,interstate,2003,2021,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,USA,SYR
+983,2676,WANA,50243,Syria – USA,interstate,2003,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,SYR
+984,2677,WANA,50243,Syria – USA,interstate,2003,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,SYR
+985,2678,WANA,50243,Syria – USA,interstate,2003,2018,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,SYR
+986,2679,WANA,50243,Syria – USA,interstate,2003,2017,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,SYR
+987,2680,WANA,50243,Syria – USA,interstate,2003,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,USA,SYR
+988,2689,WANA,50333,Iran – Saudi Arabia,interstate,1979,2023,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,SAU,IRN
+989,2690,WANA,50333,Iran – Saudi Arabia,interstate,1979,2022,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,SAU,IRN
+990,2691,WANA,50333,Iran – Saudi Arabia,interstate,1979,2021,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,international power;system/ideology,SAU,IRN
+991,2692,WANA,50333,Iran – Saudi Arabia,interstate,1979,2020,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SAU,IRN
+992,2693,WANA,50333,Iran – Saudi Arabia,interstate,1979,2019,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SAU,IRN
+993,2694,WANA,50333,Iran – Saudi Arabia,interstate,1979,2018,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SAU,IRN
+994,2695,WANA,50333,Iran – Saudi Arabia,interstate,1979,2017,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SAU,IRN
+995,2696,WANA,50333,Iran – Saudi Arabia,interstate,1979,2016,2.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,iternational power,SAU,IRN
+996,2890,WANA,51164,Afghanistan – Pakistan,interstate,1949,2023,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;other;territory,PAK,AFG
+997,2891,WANA,51164,Afghanistan – Pakistan,interstate,1949,2022,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;other;territory,PAK,AFG
+998,2892,WANA,51164,Afghanistan – Pakistan,interstate,1949,2021,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,international power;territory,PAK,AFG
+999,2893,WANA,51164,Afghanistan – Pakistan,interstate,1949,2020,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,AFG
+1000,2894,WANA,51164,Afghanistan – Pakistan,interstate,1949,2019,3.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,AFG
+1001,2895,WANA,51164,Afghanistan – Pakistan,interstate,1949,2018,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,AFG
+1002,2896,WANA,51164,Afghanistan – Pakistan,interstate,1949,2017,3.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,iternational power,PAK,AFG
+1003,2897,WANA,51164,Afghanistan – Pakistan,interstate,1949,2016,3.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,other,PAK,AFG
+1004,2898,WANA,51165,Afghanistan – Iran,interstate,2021,2023,3.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,other;resources,IRN,AFG
+1005,2899,WANA,51165,Afghanistan – Iran,interstate,2021,2022,3.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,other;resources,IRN,AFG
+1006,2900,WANA,51165,Afghanistan – Iran,interstate,2021,2021,na,na,na,na,na,na,na,na,na,na,0.0,na,IRN,AFG
+1007,2901,WANA,51165,Afghanistan – Iran,interstate,2021,2020,0.0,na,na,na,na,na,na,na,na,na,0.0,na,IRN,AFG
+1008,2902,WANA,51165,Afghanistan – Iran,interstate,2021,2019,0.0,na,na,na,na,na,na,na,na,na,0.0,na,IRN,AFG
+1009,2903,WANA,51165,Afghanistan – Iran,interstate,2021,2018,0.0,na,na,na,na,na,na,na,na,na,0.0,na,IRN,AFG
+1010,2904,WANA,51165,Afghanistan – Iran,interstate,2021,2017,0.0,na,na,na,na,na,na,na,na,na,0.0,na,IRN,AFG
+1011,2905,WANA,51165,Afghanistan – Iran,interstate,2021,2016,0.0,na,na,na,na,na,na,na,na,na,0.0,na,IRN,AFG
